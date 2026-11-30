@@ -1,84 +1,84 @@
 {
-  "show_date": "2026-11-28",
-  "prepared_at": "2026-11-29T01:58:59.145976+00:00",
+  "show_date": "2026-11-29",
+  "prepared_at": "2026-11-30T00:48:43.547321+00:00",
   "reports": [
     {
-      "title": "One Nation support surges in Victoria, as the state turns conservative",
-      "url": "https://www.abc.net.au/news/2026-11-29/one-nation-victoria-state-election-performance/107436414",
-      "source": "ABC / Australia",
-      "published_at": "2026-11-29T01:46:01+00:00",
+      "title": "Pakistani astronaut returns to Earth after landmark mission to China’s space station",
+      "url": "https://www.france24.com/en/asia-pacific/20261130-pakistan-astronaut-earth-mission-china-space-station",
+      "source": "France 24 / France",
+      "published_at": "2026-11-30T00:46:32+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
-      "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
-      "source": "Guardian world news",
-      "published_at": "2026-11-29T01:41:18+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "Le Sserafim Pureflow Singapore concert: K-pop superstars make fans’ night at new Apex @ Expo",
-      "url": "https://www.channelnewsasia.com/entertainment/le-sserafim-pureflow-singapore-review-6589701",
+      "title": "Japan October factory output falls 1.6% month-on-month",
+      "url": "https://www.channelnewsasia.com/business/japan-october-factory-output-falls-16-month-month-6591576",
       "source": "CNA / Singapore",
-      "published_at": "2026-11-29T01:41:02+00:00",
+      "published_at": "2026-11-30T00:43:13+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "Victorian election 2026 live results: Greens leader says ‘historic’ result could make them opposition; Labor brand ‘damaged’ by federal budget, Paterson says",
-      "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
-      "source": "Guardian world news",
-      "published_at": "2026-11-29T01:36:17+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "Russian-Palestinian dual citizen killed in IDF strike on Khan Yunis hospital, says TASS - report",
-      "url": "https://www.jpost.com/international/article-916405",
-      "source": "Jerusalem Post Headlines",
-      "published_at": "2026-11-29T01:33:42+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "Electric scooter interrupts Polish football match",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/electric-scooter-interrupts-polish-football-match?traffic_source=rss",
-      "source": "Al Jazeera world news",
-      "published_at": "2026-11-29T01:32:06+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "Breaking: Four teens dead, woman in hospital after Lockyer Valley car crash",
-      "url": "https://www.abc.net.au/news/2026-11-29/teenagers-die-in-lockyer-valley-qld-crash/107439554",
+      "title": "US boxing star Charlo labels long-awaited Tszyu fight 'washed and dead'",
+      "url": "https://www.abc.net.au/news/2026-11-30/boxing-jermell-charlo-tim-tszyu-fight-chance-washed-dead/107442076",
       "source": "ABC / Australia",
-      "published_at": "2026-11-29T01:28:59+00:00",
+      "published_at": "2026-11-30T00:41:46+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "UN expert Albanese arrives in Mexico after Costa Rica denied entry",
-      "url": "https://www.dw.com/en/un-expert-albanese-arrives-in-mexico-after-costa-rica-denied-entry/a-80088482?maca=en-rss-en-all-1573-rdf",
-      "source": "DW / Germany",
-      "published_at": "2026-11-29T01:15:00+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "Men in Vienna rally against violence towards women",
-      "url": "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women?traffic_source=rss",
-      "source": "Al Jazeera world news",
-      "published_at": "2026-11-29T01:08:17+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "We cannot understand our Jewish identity without knowing Tanach - opinion",
-      "url": "https://www.jpost.com/opinion/article-916091",
+      "title": "BoP officials tell ‘Post’ Israel’s Gaza decision is a ‘turning point’ ahead of Trump briefing",
+      "url": "https://www.jpost.com/international/article-916536",
       "source": "Jerusalem Post Headlines",
-      "published_at": "2026-11-29T00:56:20+00:00",
+      "published_at": "2026-11-30T00:38:08+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "Pauline Hanson names Liberal party defector Colleen Harkin as new One Nation Victoria leader",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/30/pauline-hanson-names-liberal-party-defector-colleen-harkin-leader-one-nation-victoria-state-election-politics-ntwnfb",
+      "source": "Guardian world news",
+      "published_at": "2026-11-30T00:34:39+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "Flights delayed across US on one of busiest travel days of the year",
+      "url": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC U.S. and Canada",
+      "published_at": "2026-11-30T00:31:37+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "Why Argentina’s Congress passed gambling restrictions after years of delay",
+      "url": "https://www.aljazeera.com/news/2026/11/30/why-argentinas-congress-passed-gambling-restrictions-after-years-of-delay?traffic_source=rss",
+      "source": "Al Jazeera world news",
+      "published_at": "2026-11-30T00:29:00+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "Beau Lamarre-Condon’s mother visited son in jail more than 80 times and spoke with him in code, court hears",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/30/beau-lamarre-condon-mother-coleen-lamarre-spoke-code-court-hears-ntwnfb",
+      "source": "Guardian world news",
+      "published_at": "2026-11-30T00:27:21+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "Police chief's Interpol trip aims to block arrest warrants against Ben-Gvir, Israeli officials",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916535",
+      "source": "Jerusalem Post Headlines",
+      "published_at": "2026-11-30T00:25:50+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "Abalone fishers call on regulator to reject antibiotic request from salmon industry",
+      "url": "https://www.abc.net.au/news/2026-11-30/tas-abalone-salmon-tas-florfenicol-permit-application/107441328",
+      "source": "ABC / Australia",
+      "published_at": "2026-11-30T00:19:52+00:00",
       "topic": "News",
       "kind": "News report"
     }
