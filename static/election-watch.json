@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T08:59:41.483396+00:00",
+  "checked_at": "2026-12-03T11:17:01.817192+00:00",
   "election_date": "2026-11-03",
   "model_version": "1.2-current-polls-trend-unvalidated",
   "races": [
@@ -41,7 +41,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "senate:AL:a58c75c1-3077-4166-b423-7fc106199529",
@@ -81,7 +81,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "senate:AR:8815ec42-9966-4a24-8d13-e9e88e52747f",
@@ -121,7 +121,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "senate:CO:fe24b75f-0b09-4c0a-afdf-805b480929f7",
@@ -170,7 +170,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "senate:FL:b59d96b4-5318-4497-a4d1-9bd83217ac76",
@@ -318,7 +318,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "senate:GA:00fd3a01-c10a-4a40-89fd-9b97bcc17d82",
@@ -385,7 +385,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "senate:IA:6504c9a1-f6af-4517-8475-b563a47234cf",
@@ -479,7 +479,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "senate:IL:3be1195b-6fc6-42c2-b5cd-8605748da86a",
@@ -528,7 +528,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "senate:KS:5cb51572-4167-49a2-b7a6-eec3fa3a1945",
@@ -622,7 +622,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "senate:LA:08728cf9-27d9-4d84-8a37-2168f60a35cb",
@@ -662,7 +662,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "senate:MA:98240db9-3ce6-4ded-8a07-afc3f0903c21",
@@ -672,14 +672,14 @@
       "race_id": "98240db9-3ce6-4ded-8a07-afc3f0903c21",
       "dem": "Ed Markey",
       "rep": "John Deaton",
-      "dem_poll": 55.0,
-      "rep_poll": 30.3,
-      "margin": 24.7,
+      "dem_poll": 53.0,
+      "rep_poll": 32.0,
+      "margin": 21.0,
       "dem_win": null,
       "rep_win": null,
-      "sigma": 5.35,
-      "pollsters": 3,
-      "effective_polls": 2.57,
+      "sigma": 6.67,
+      "pollsters": 1,
+      "effective_polls": 1.0,
       "latest_poll": "2026-10-31",
       "status": "Pre-election model stopped; consult official election results",
       "polls": [
@@ -691,36 +691,18 @@
           "n": 877.0,
           "url": "https://scholars.unh.edu/survey_center_polls/1014/",
           "internal": false
-        },
-        {
-          "pollster_name": "UMass Lowell",
-          "end": "2026-10-18",
-          "dem_pct": 55.0,
-          "rep_pct": 26.0,
-          "n": 850.0,
-          "url": "https://www.uml.edu/news/press-releases/2026/102826-new-england-polls.aspx",
-          "internal": false
-        },
-        {
-          "pollster_name": "Suffolk University",
-          "end": "2026-10-18",
-          "dem_pct": 60.0,
-          "rep_pct": 31.8,
-          "n": 500.0,
-          "url": "https://www.suffolk.edu/academics/research-at-suffolk/political-research-center/polls/massachusetts#collapse-October-20-2026-Massachusetts-Governor-and-US-Senate-Statewide-and-Bellwether-with-The-Boston-Globe",
-          "internal": false
         }
       ],
       "trend_adjustment": 0.0,
       "trend_pollsters": 0,
       "model_basis": "Current polls; trend evidence insufficient",
-      "evidence_level": "Multiple pollsters; calibration still untested",
-      "forecast_margin": 24.65,
+      "evidence_level": "Low: fewer than 3 pollsters or effective polls below 2",
+      "forecast_margin": 21.0,
       "prior_margin": null,
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "senate:ME:eea2d6d6-bcb0-4fe7-b1da-ec22a14df253",
@@ -859,7 +841,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "senate:MI:8069ba7e-4ac6-449d-ae1e-f7fc5dee4a19",
@@ -870,13 +852,13 @@
       "dem": "Abdul El-Sayed",
       "rep": "Mike Rogers",
       "dem_poll": 50.5,
-      "rep_poll": 45.2,
-      "margin": 5.3,
+      "rep_poll": 45.1,
+      "margin": 5.4,
       "dem_win": null,
       "rep_win": null,
-      "sigma": 4.19,
-      "pollsters": 17,
-      "effective_polls": 15.01,
+      "sigma": 4.21,
+      "pollsters": 16,
+      "effective_polls": 14.09,
       "latest_poll": "2026-11-02",
       "status": "Pre-election model stopped; consult official election results",
       "polls": [
@@ -1023,27 +1005,18 @@
           "n": 836.0,
           "url": "https://ippsr.msu.edu/news/msu-poll-shows-benson-large-lead-while-el-sayed-roger-race-tight",
           "internal": false
-        },
-        {
-          "pollster_name": "Marist University",
-          "end": "2026-10-18",
-          "dem_pct": 50.0,
-          "rep_pct": 48.0,
-          "n": 1185.0,
-          "url": "https://maristpoll.marist.edu/polls/midterm-elections-in-michigan-october-2026/",
-          "internal": false
         }
       ],
       "trend_adjustment": 0.0,
       "trend_pollsters": 0,
       "model_basis": "Current polls; trend evidence insufficient",
       "evidence_level": "Multiple pollsters; calibration still untested",
-      "forecast_margin": 5.28,
+      "forecast_margin": 5.44,
       "prior_margin": null,
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "senate:MN:fd4a6546-ff73-46f2-a9df-6f92f6f959a8",
@@ -1137,7 +1110,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "senate:MS:f137f0b7-6bc7-42c5-a594-d1a8a3ef3e15",
@@ -1177,7 +1150,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "senate:MT:2de1c5ad-374a-4c51-9f99-8432d8e980f6",
@@ -1187,14 +1160,14 @@
       "race_id": "2de1c5ad-374a-4c51-9f99-8432d8e980f6",
       "dem": "Alani Bankhead",
       "rep": "Kurt Alme",
-      "dem_poll": 19.0,
-      "rep_poll": 37.2,
-      "margin": -18.2,
+      "dem_poll": 17.8,
+      "rep_poll": 32.4,
+      "margin": -14.6,
       "dem_win": null,
       "rep_win": null,
-      "sigma": 8.5,
-      "pollsters": 3,
-      "effective_polls": 2.71,
+      "sigma": 10.77,
+      "pollsters": 2,
+      "effective_polls": 1.71,
       "latest_poll": "2026-10-23",
       "status": "Pre-election model stopped; consult official election results",
       "polls": [
@@ -1215,27 +1188,18 @@
           "n": 720.0,
           "url": "https://dailymontanan.com/2026/10/29/mountain-state-poll-shows-close-races-for-federal-offices/",
           "internal": false
-        },
-        {
-          "pollster_name": "Quantus Insights",
-          "end": "2026-10-18",
-          "dem_pct": 21.2,
-          "rep_pct": 45.6,
-          "n": 667.0,
-          "url": "https://quantusinsights.org/f/montana-senate-alme-leads-by-16-as-bodnar-consolidates",
-          "internal": false
         }
       ],
       "trend_adjustment": 0.0,
       "trend_pollsters": 0,
       "model_basis": "Current polls; trend evidence insufficient",
-      "evidence_level": "Multiple pollsters; calibration still untested",
-      "forecast_margin": -18.21,
+      "evidence_level": "Low: fewer than 3 pollsters or effective polls below 2",
+      "forecast_margin": -14.59,
       "prior_margin": null,
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "senate:NC:70395c5f-9aee-4a8f-a647-b656d0f894a3",
@@ -1329,7 +1293,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "senate:NH:85026c96-181d-4074-b438-5798d23c7077",
@@ -1405,7 +1369,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "senate:NM:77777465-3b79-4824-bc90-a88a503b985d",
@@ -1445,7 +1409,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "senate:OH:df65b49b-388c-4867-ab75-d8e2a78ed5ea",
@@ -1456,13 +1420,13 @@
       "dem": "Sherrod Brown",
       "rep": "Jon Husted",
       "dem_poll": 48.7,
-      "rep_poll": 45.8,
-      "margin": 2.9,
+      "rep_poll": 45.9,
+      "margin": 2.8,
       "dem_win": null,
       "rep_win": null,
-      "sigma": 4.21,
-      "pollsters": 15,
-      "effective_polls": 13.01,
+      "sigma": 4.23,
+      "pollsters": 14,
+      "effective_polls": 12.14,
       "latest_poll": "2026-11-01",
       "status": "Pre-election model stopped; consult official election results",
       "polls": [
@@ -1591,27 +1555,18 @@
           "n": 1592.0,
           "url": "https://www.foxnews.com/politics/fox-news-poll-gender-gap-pocketbook-pain-shape-ohio-senate-race",
           "internal": false
-        },
-        {
-          "pollster_name": "Marist University",
-          "end": "2026-10-18",
-          "dem_pct": 48.0,
-          "rep_pct": 44.0,
-          "n": 1176.0,
-          "url": "https://maristpoll.marist.edu/polls/midterm-elections-in-ohio-october-2026/",
-          "internal": false
         }
       ],
       "trend_adjustment": 0.0,
-      "trend_pollsters": 2,
+      "trend_pollsters": 1,
       "model_basis": "Current polls; trend evidence insufficient",
       "evidence_level": "Multiple pollsters; calibration still untested",
-      "forecast_margin": 2.86,
+      "forecast_margin": 2.8,
       "prior_margin": null,
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "senate:SC:15314566-c454-4722-b119-8ac87efa2e93",
@@ -1688,7 +1643,7 @@
         }
       ],
       "trend_adjustment": 0.0,
-      "trend_pollsters": 1,
+      "trend_pollsters": 0,
       "model_basis": "Current polls; trend evidence insufficient",
       "evidence_level": "Multiple pollsters; calibration still untested",
       "forecast_margin": -0.97,
@@ -1696,7 +1651,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "senate:TN:2e5552a3-47dc-4697-9f59-f2ec3af08c69",
@@ -1736,7 +1691,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "senate:TX:d99dd21d-c466-4b21-b6cc-5018468d17de",
@@ -1746,14 +1701,14 @@
       "race_id": "d99dd21d-c466-4b21-b6cc-5018468d17de",
       "dem": "James Talarico",
       "rep": "Ken Paxton",
-      "dem_poll": 49.7,
+      "dem_poll": 49.6,
       "rep_poll": 46.1,
       "margin": 3.6,
       "dem_win": null,
       "rep_win": null,
-      "sigma": 4.16,
-      "pollsters": 17,
-      "effective_polls": 15.66,
+      "sigma": 4.17,
+      "pollsters": 16,
+      "effective_polls": 14.82,
       "latest_poll": "2026-11-02",
       "status": "Pre-election model stopped; consult official election results",
       "polls": [
@@ -1900,27 +1855,18 @@
           "n": 1398.0,
           "url": "https://www.foxnews.com/politics/fox-news-poll-texas-senate-race-galloping-toward-photo-finish",
           "internal": false
-        },
-        {
-          "pollster_name": "Slingshot Strategies",
-          "end": "2026-10-18",
-          "dem_pct": 51.0,
-          "rep_pct": 47.0,
-          "n": 969.0,
-          "url": "https://texaspublicopinionresearch.substack.com/p/october-poll-in-texas-general-election",
-          "internal": false
         }
       ],
       "trend_adjustment": 0.0,
       "trend_pollsters": 2,
       "model_basis": "Current polls; trend evidence insufficient",
       "evidence_level": "Multiple pollsters; calibration still untested",
-      "forecast_margin": 3.57,
+      "forecast_margin": 3.55,
       "prior_margin": null,
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "house:AK:1a6333ce-cb11-4484-9abc-8b4e93aef172",
@@ -1969,7 +1915,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "house:AL:c5e7e34c-92d5-42b6-ad57-e5c784dcdf20",
@@ -2009,7 +1955,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "house:AZ:9e8a65f0-fe48-466c-a9e7-7294d4645cdd",
@@ -2049,7 +1995,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "house:CA:657a5e3c-f0ab-41ed-9f95-23cacfcb2bdc",
@@ -2089,7 +2035,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "house:CA:9ca8cff2-8c65-40af-8d46-e33ae5563a58",
@@ -2129,7 +2075,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "house:CA:3cbd0c4c-f073-481c-9380-66603077c5dd",
@@ -2178,7 +2124,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "house:CO:6a947c92-e683-47ef-ba80-71e56a333bcb",
@@ -2218,7 +2164,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "house:CO:7465714e-dca1-4566-b075-3196f87d733b",
@@ -2228,14 +2174,14 @@
       "race_id": "7465714e-dca1-4566-b075-3196f87d733b",
       "dem": "Jessica Killin",
       "rep": "Jeff Crank",
-      "dem_poll": 45.2,
-      "rep_poll": 42.9,
-      "margin": 2.3,
+      "dem_poll": 47.0,
+      "rep_poll": 47.0,
+      "margin": 0.0,
       "dem_win": null,
       "rep_win": null,
-      "sigma": 6.73,
-      "pollsters": 2,
-      "effective_polls": 1.99,
+      "sigma": 6.99,
+      "pollsters": 1,
+      "effective_polls": 1.0,
       "latest_poll": "2026-10-20",
       "status": "Pre-election model stopped; consult official election results",
       "polls": [
@@ -2247,27 +2193,18 @@
           "n": 577.0,
           "url": "https://x.com/cjwarnke/status/2113764039218397211?s=20",
           "internal": true
-        },
-        {
-          "pollster_name": "Global Strategy Group",
-          "end": "2026-10-18",
-          "dem_pct": 43.0,
-          "rep_pct": 38.0,
-          "n": 500.0,
-          "url": "https://coloradosun.com/2026/10/22/jessica-killin-poll-lead-jeff-crank/",
-          "internal": true
         }
       ],
       "trend_adjustment": 0.0,
       "trend_pollsters": 0,
       "model_basis": "Current polls; trend evidence insufficient",
       "evidence_level": "Low: fewer than 3 pollsters or effective polls below 2",
-      "forecast_margin": 2.29,
+      "forecast_margin": 0.0,
       "prior_margin": null,
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "house:FL:5363fdfe-9699-4e1a-aa3d-61394471f296",
@@ -2307,7 +2244,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "house:FL:062ae644-cfe4-4fc4-a303-cc2eb7c1a24b",
@@ -2347,7 +2284,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "house:IN:60b481c4-238d-48f6-b390-ec4e73f67e4d",
@@ -2387,7 +2324,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "house:KS:b6b96497-d095-45c0-8db5-1f8bd1794017",
@@ -2427,7 +2364,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "house:ME:6eda5a76-27ad-4e19-ba29-cb52553b4020",
@@ -2467,7 +2404,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "house:ME:c587aa21-f06f-47d6-ae64-ebbd9d0a43d7",
@@ -2507,7 +2444,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "house:MI:760ac9f7-8805-4a79-bb99-716c3b3309a9",
@@ -2547,7 +2484,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "house:MN:88e4b99a-494c-46f3-9805-131a4529923c",
@@ -2587,7 +2524,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "house:MO:9fc28897-7a41-4c9c-8288-07e3fe08ff34",
@@ -2627,7 +2564,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "house:MT:f34abca0-d7c7-44c0-a113-a8978a9dad47",
@@ -2676,7 +2613,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "house:MT:58da9b39-ca7d-44e9-b1b9-08ccd9629d4a",
@@ -2716,7 +2653,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "house:NH:8772ab65-140c-4d53-8108-50b88b523dce",
@@ -2765,7 +2702,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "house:NH:10137906-94cd-42be-933a-74f28309d24f",
@@ -2814,7 +2751,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "house:OH:cb91fa27-43b7-4f38-bb13-fa7928a64174",
@@ -2854,7 +2791,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "house:PA:74b4585d-53eb-4f7c-b06a-39f485261149",
@@ -2894,7 +2831,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "house:PA:7a73a2bb-7253-43a0-bb03-78ae58794086",
@@ -2934,7 +2871,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "house:PA:bfab286e-07a7-490d-b463-a655e61481ab",
@@ -2974,7 +2911,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "house:PA:4868e333-5fd2-4237-9f71-b119177aa9df",
@@ -3014,7 +2951,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "house:SC:1fa0063d-2105-4335-a22a-93aaf03f359b",
@@ -3054,7 +2991,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "house:TX:e2ff1d6e-f2ef-432c-ba6b-b3eb17a123f4",
@@ -3094,7 +3031,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "house:TX:63a220e9-427d-4b10-8435-eb2d33c3c0e3",
@@ -3134,7 +3071,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "house:TX:7e1c30ea-72d7-4d57-90a4-22c6c5d3f770",
@@ -3174,7 +3111,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "house:VA:b4ed2906-ddb9-4b3a-880e-b8443d5dcc16",
@@ -3223,7 +3160,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "house:WA:c8fd3235-6723-4535-b93f-38cce6627569",
@@ -3263,7 +3200,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "governor:AL:ff4ece22-ea3e-48ca-9955-d0e4c01d8e3a",
@@ -3303,7 +3240,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "governor:AZ:118daea0-3ebb-4a32-af77-bb896d1c7e6d",
@@ -3370,7 +3307,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "governor:CA:6d765d6a-c857-4bea-b1fe-bf9bae0713a1",
@@ -3455,7 +3392,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "governor:CO:db393a4f-5a08-4076-a593-57b0a89622db",
@@ -3504,7 +3441,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "governor:CT:53ee206c-198b-40d7-b3e5-9c2970c20843",
@@ -3544,7 +3481,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "governor:FL:5c30013f-cca8-40cc-bdbf-2dfb75c5214b",
@@ -3692,7 +3629,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "governor:GA:51846c5c-5e12-4a8c-bd23-e24dbcd12ef5",
@@ -3768,7 +3705,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "governor:IA:75a8a639-52be-4bd4-8d35-f46ea99c5786",
@@ -3844,7 +3781,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "governor:ID:bfc47176-249a-4860-904b-708e1a0c0242",
@@ -3884,7 +3821,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "governor:IL:120431fc-7a75-4bf8-b06a-e67a6d7732ec",
@@ -3933,7 +3870,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "governor:KS:87794e93-b6e9-4ae8-90f2-349d5ede05ca",
@@ -4036,7 +3973,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "governor:MA:f715ce1b-4cbf-42a3-baee-d2ed158596e3",
@@ -4046,14 +3983,14 @@
       "race_id": "f715ce1b-4cbf-42a3-baee-d2ed158596e3",
       "dem": "Maura Healey",
       "rep": "Mike Minogue",
-      "dem_poll": 56.3,
-      "rep_poll": 34.1,
-      "margin": 22.2,
+      "dem_poll": 55.0,
+      "rep_poll": 36.0,
+      "margin": 19.0,
       "dem_win": null,
       "rep_win": null,
-      "sigma": 5.2,
-      "pollsters": 3,
-      "effective_polls": 2.56,
+      "sigma": 6.55,
+      "pollsters": 1,
+      "effective_polls": 1.0,
       "latest_poll": "2026-10-31",
       "status": "Pre-election model stopped; consult official election results",
       "polls": [
@@ -4065,36 +4002,18 @@
           "n": 894.0,
           "url": "https://scholars.unh.edu/survey_center_polls/1014/",
           "internal": false
-        },
-        {
-          "pollster_name": "UMass Lowell",
-          "end": "2026-10-18",
-          "dem_pct": 57.0,
-          "rep_pct": 29.0,
-          "n": 850.0,
-          "url": "https://www.uml.edu/news/press-releases/2026/102826-new-england-polls.aspx",
-          "internal": false
-        },
-        {
-          "pollster_name": "Suffolk University",
-          "end": "2026-10-18",
-          "dem_pct": 58.6,
-          "rep_pct": 36.0,
-          "n": 500.0,
-          "url": "https://www.suffolk.edu/academics/research-at-suffolk/political-research-center/polls/massachusetts#collapse-October-20-2026-Massachusetts-Governor-and-US-Senate-Statewide-and-Bellwether-with-The-Boston-Globe",
-          "internal": false
         }
       ],
       "trend_adjustment": 0.0,
       "trend_pollsters": 0,
       "model_basis": "Current polls; trend evidence insufficient",
-      "evidence_level": "Multiple pollsters; calibration still untested",
-      "forecast_margin": 22.16,
+      "evidence_level": "Low: fewer than 3 pollsters or effective polls below 2",
+      "forecast_margin": 19.0,
       "prior_margin": null,
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "governor:ME:c907ae73-739f-4b4d-af3f-bd59c57ed993",
@@ -4224,7 +4143,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "governor:MI:8f54223a-e319-4635-b757-4e45fc86c856",
@@ -4235,13 +4154,13 @@
       "dem": "Jocelyn Benson",
       "rep": "John James",
       "dem_poll": 51.8,
-      "rep_poll": 43.1,
-      "margin": 8.7,
+      "rep_poll": 43.0,
+      "margin": 8.9,
       "dem_win": null,
       "rep_win": null,
-      "sigma": 4.24,
-      "pollsters": 13,
-      "effective_polls": 11.72,
+      "sigma": 4.25,
+      "pollsters": 12,
+      "effective_polls": 10.81,
       "latest_poll": "2026-11-01",
       "status": "Pre-election model stopped; consult official election results",
       "polls": [
@@ -4352,27 +4271,18 @@
           "n": 836.0,
           "url": "https://ippsr.msu.edu/news/msu-poll-shows-benson-large-lead-while-el-sayed-roger-race-tight",
           "internal": false
-        },
-        {
-          "pollster_name": "Marist University",
-          "end": "2026-10-18",
-          "dem_pct": 51.0,
-          "rep_pct": 45.0,
-          "n": 1185.0,
-          "url": "https://maristpoll.marist.edu/polls/midterm-elections-in-michigan-october-2026/",
-          "internal": false
         }
       ],
       "trend_adjustment": 0.0,
       "trend_pollsters": 0,
       "model_basis": "Current polls; trend evidence insufficient",
       "evidence_level": "Multiple pollsters; calibration still untested",
-      "forecast_margin": 8.72,
+      "forecast_margin": 8.9,
       "prior_margin": null,
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "governor:MN:3450e89a-4d4b-454e-bd27-b92950f69af0",
@@ -4457,7 +4367,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "governor:NE:17ee3d2c-159b-45f4-b3bb-5ba1b867bee9",
@@ -4467,14 +4377,14 @@
       "race_id": "17ee3d2c-159b-45f4-b3bb-5ba1b867bee9",
       "dem": "Lynne Walz",
       "rep": "Jim Pillen",
-      "dem_poll": 42.7,
-      "rep_poll": 48.8,
-      "margin": -6.1,
+      "dem_poll": 43.2,
+      "rep_poll": 50.5,
+      "margin": -7.4,
       "dem_win": null,
       "rep_win": null,
-      "sigma": 5.07,
-      "pollsters": 6,
-      "effective_polls": 4.01,
+      "sigma": 5.29,
+      "pollsters": 3,
+      "effective_polls": 2.66,
       "latest_poll": "2026-10-29",
       "status": "Pre-election model stopped; consult official election results",
       "polls": [
@@ -4504,45 +4414,18 @@
           "n": 407.0,
           "url": "https://netchoice.org/netchoice-echelon-insights-poll-voters-rank-ai-regulation-far-behind-cost-of-living-want-one-national-ai-standard/",
           "internal": false
-        },
-        {
-          "pollster_name": "Global Strategy Group",
-          "end": "2026-10-18",
-          "dem_pct": 39.0,
-          "rep_pct": 40.0,
-          "n": 800.0,
-          "url": "https://drive.google.com/file/d/1g4TU7GCq4qgQVhD3aLRfT430gg401LYo/view",
-          "internal": true
-        },
-        {
-          "pollster_name": "National Public Affairs",
-          "end": "2026-10-18",
-          "dem_pct": 41.0,
-          "rep_pct": 47.0,
-          "n": 598.0,
-          "url": "https://backend.natpublicaffairs.com/media/NE_Tracker_R2_Trend_Memo_102226.7.pdf",
-          "internal": true
-        },
-        {
-          "pollster_name": "Concord Public Opinion Partners",
-          "end": "2026-10-18",
-          "dem_pct": 43.0,
-          "rep_pct": 40.0,
-          "n": 500.0,
-          "url": "https://concordpublicopinionpartners.org/polls/nebraska-ge-2026",
-          "internal": true
         }
       ],
       "trend_adjustment": 0.0,
       "trend_pollsters": 0,
       "model_basis": "Current polls; trend evidence insufficient",
       "evidence_level": "Multiple pollsters; calibration still untested",
-      "forecast_margin": -6.13,
+      "forecast_margin": -7.37,
       "prior_margin": null,
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "governor:NH:aa4c8492-41ef-43e6-8771-ad6f1238b696",
@@ -4618,7 +4501,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "governor:NM:8c21109e-b56d-4126-81d7-88b555c9cec3",
@@ -4658,7 +4541,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "governor:NV:3d1bb307-25e7-4313-a1a0-142ed01dd9fd",
@@ -4707,7 +4590,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "governor:NY:830006b7-3338-4479-91e2-6676f21dde7f",
@@ -4783,7 +4666,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "governor:OH:f53d2c84-3d3b-451a-ad32-a0355ffaeae9",
@@ -4794,13 +4677,13 @@
       "dem": "Amy Acton",
       "rep": "Vivek Ramaswamy",
       "dem_poll": 49.6,
-      "rep_poll": 45.2,
-      "margin": 4.4,
+      "rep_poll": 45.3,
+      "margin": 4.3,
       "dem_win": null,
       "rep_win": null,
-      "sigma": 4.23,
-      "pollsters": 14,
-      "effective_polls": 12.15,
+      "sigma": 4.25,
+      "pollsters": 13,
+      "effective_polls": 11.28,
       "latest_poll": "2026-11-01",
       "status": "Pre-election model stopped; consult official election results",
       "polls": [
@@ -4920,27 +4803,18 @@
           "n": 1592.0,
           "url": "https://www.foxnews.com/politics/fox-news-poll-gender-gap-pocketbook-pain-shape-ohio-senate-race",
           "internal": false
-        },
-        {
-          "pollster_name": "Marist University",
-          "end": "2026-10-18",
-          "dem_pct": 50.0,
-          "rep_pct": 43.0,
-          "n": 1176.0,
-          "url": "https://maristpoll.marist.edu/polls/midterm-elections-in-ohio-october-2026/",
-          "internal": false
         }
       ],
       "trend_adjustment": 0.0,
       "trend_pollsters": 1,
       "model_basis": "Current polls; trend evidence insufficient",
       "evidence_level": "Multiple pollsters; calibration still untested",
-      "forecast_margin": 4.41,
+      "forecast_margin": 4.26,
       "prior_margin": null,
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "governor:PA:85f663f1-ccfd-4b88-991f-d204dbaec233",
@@ -4950,14 +4824,14 @@
       "race_id": "85f663f1-ccfd-4b88-991f-d204dbaec233",
       "dem": "Josh Shapiro",
       "rep": "Stacy Garrity",
-      "dem_poll": 58.1,
-      "rep_poll": 34.8,
-      "margin": 23.3,
+      "dem_poll": 59.9,
+      "rep_poll": 35.6,
+      "margin": 24.3,
       "dem_win": null,
       "rep_win": null,
-      "sigma": 4.91,
-      "pollsters": 3,
-      "effective_polls": 2.81,
+      "sigma": 6.62,
+      "pollsters": 2,
+      "effective_polls": 1.84,
       "latest_poll": "2026-11-01",
       "status": "Pre-election model stopped; consult official election results",
       "polls": [
@@ -4978,27 +4852,18 @@
           "n": 400.0,
           "url": "https://www.activote.net/polls/2026/pa-governor/2026-10-21/",
           "internal": false
-        },
-        {
-          "pollster_name": "Franklin & Marshall College",
-          "end": "2026-10-18",
-          "dem_pct": 54.0,
-          "rep_pct": 33.0,
-          "n": 808.0,
-          "url": "https://www.fandmpoll.org/franklin-marshall-college-poll-release-october-2026/",
-          "internal": false
         }
       ],
       "trend_adjustment": 0.0,
       "trend_pollsters": 0,
       "model_basis": "Current polls; trend evidence insufficient",
-      "evidence_level": "Multiple pollsters; calibration still untested",
-      "forecast_margin": 23.3,
+      "evidence_level": "Low: fewer than 3 pollsters or effective polls below 2",
+      "forecast_margin": 24.29,
       "prior_margin": null,
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "governor:RI:f1a05535-a07c-4c91-bc78-41280b96f1a8",
@@ -5038,7 +4903,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "governor:SC:5fd56fa3-965a-4bb0-97c9-e2224a12dedb",
@@ -5097,7 +4962,7 @@
         }
       ],
       "trend_adjustment": 0.0,
-      "trend_pollsters": 1,
+      "trend_pollsters": 0,
       "model_basis": "Current polls; trend evidence insufficient",
       "evidence_level": "Multiple pollsters; calibration still untested",
       "forecast_margin": -10.5,
@@ -5105,7 +4970,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "governor:SD:e8910f80-95a1-4fdf-b402-379938f2a1a1",
@@ -5154,7 +5019,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "governor:TN:a48ea5a3-9d42-4555-a32b-c10094ad634a",
@@ -5194,7 +5059,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "governor:TX:fe1f0a9f-398c-415d-a0f1-74b42972f5db",
@@ -5205,13 +5070,13 @@
       "dem": "Gina Hinojosa",
       "rep": "Greg Abbott",
       "dem_poll": 47.5,
-      "rep_poll": 48.9,
-      "margin": -1.4,
+      "rep_poll": 48.8,
+      "margin": -1.3,
       "dem_win": null,
       "rep_win": null,
-      "sigma": 4.16,
-      "pollsters": 15,
-      "effective_polls": 13.88,
+      "sigma": 4.17,
+      "pollsters": 14,
+      "effective_polls": 13.05,
       "latest_poll": "2026-11-02",
       "status": "Pre-election model stopped; consult official election results",
       "polls": [
@@ -5340,27 +5205,18 @@
           "n": 1398.0,
           "url": "https://www.foxnews.com/politics/fox-news-poll-texas-senate-race-galloping-toward-photo-finish",
           "internal": false
-        },
-        {
-          "pollster_name": "Slingshot Strategies",
-          "end": "2026-10-18",
-          "dem_pct": 48.0,
-          "rep_pct": 51.0,
-          "n": 969.0,
-          "url": "https://texaspublicopinionresearch.substack.com/p/october-poll-in-texas-general-election",
-          "internal": false
         }
       ],
       "trend_adjustment": 0.0,
       "trend_pollsters": 2,
       "model_basis": "Current polls; trend evidence insufficient",
       "evidence_level": "Multiple pollsters; calibration still untested",
-      "forecast_margin": -1.36,
+      "forecast_margin": -1.29,
       "prior_margin": null,
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "governor:VT:0cfd4c9a-8767-4d53-bc7b-33584b6c53e5",
@@ -5409,7 +5265,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     },
     {
       "id": "governor:WI:21105b67-0435-425e-a9ef-284ab91297b8",
@@ -5467,7 +5323,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-02T08:59:38.980512+00:00"
+      "collected_at": "2026-12-03T11:16:59.676431+00:00"
     }
   ],
   "source_checks": [
@@ -5476,7 +5332,7 @@
       "ok": true,
       "truncated": false,
       "downloaded": 945,
-      "usable": 164,
+      "usable": 154,
       "rejected": 0
     },
     {
@@ -5484,7 +5340,7 @@
       "ok": true,
       "truncated": true,
       "downloaded": 1200,
-      "usable": 103,
+      "usable": 97,
       "rejected": 0
     },
     {
@@ -5492,7 +5348,7 @@
       "ok": true,
       "truncated": false,
       "downloaded": 1048,
-      "usable": 175,
+      "usable": 163,
       "rejected": 0
     }
   ],
