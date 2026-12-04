@@ -1,85 +1,85 @@
 {
-  "show_date": "2026-11-29",
-  "prepared_at": "2026-11-30T00:48:43.547321+00:00",
+  "show_date": "2026-12-04",
+  "prepared_at": "2026-12-04T23:15:17.394022+00:00",
   "reports": [
     {
-      "title": "Pakistani astronaut returns to Earth after landmark mission to China’s space station",
-      "url": "https://www.france24.com/en/asia-pacific/20261130-pakistan-astronaut-earth-mission-china-space-station",
-      "source": "France 24 / France",
-      "published_at": "2026-11-30T00:46:32+00:00",
+      "title": "San Antonio police say a person shot by ICE officer is hospitalized in critical condition",
+      "url": "https://www.pbs.org/newshour/nation/san-antonio-police-say-a-person-shot-by-ice-officer-is-hospitalized-in-critical-condition",
+      "source": "PBS NewsHour",
+      "published_at": "2026-12-04T23:09:16+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "Japan October factory output falls 1.6% month-on-month",
-      "url": "https://www.channelnewsasia.com/business/japan-october-factory-output-falls-16-month-month-6591576",
+      "title": "How a sailing community has been built around inclusion, belonging",
+      "url": "https://www.abc.net.au/news/2026-12-05/townsville-disability-sailing-club-reinvents-itself/107446504",
+      "source": "ABC / Australia",
+      "published_at": "2026-12-04T23:07:09+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "US Supreme Court clears way for Fort Hood shooter's execution",
+      "url": "https://www.channelnewsasia.com/world/us-supreme-court-clears-way-fort-hood-shooters-execution-6605931",
       "source": "CNA / Singapore",
-      "published_at": "2026-11-30T00:43:13+00:00",
+      "published_at": "2026-12-04T23:04:25+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "US boxing star Charlo labels long-awaited Tszyu fight 'washed and dead'",
-      "url": "https://www.abc.net.au/news/2026-11-30/boxing-jermell-charlo-tim-tszyu-fight-chance-washed-dead/107442076",
-      "source": "ABC / Australia",
-      "published_at": "2026-11-30T00:41:46+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "BoP officials tell ‘Post’ Israel’s Gaza decision is a ‘turning point’ ahead of Trump briefing",
-      "url": "https://www.jpost.com/international/article-916536",
-      "source": "Jerusalem Post Headlines",
-      "published_at": "2026-11-30T00:38:08+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "Pauline Hanson names Liberal party defector Colleen Harkin as new One Nation Victoria leader",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/30/pauline-hanson-names-liberal-party-defector-colleen-harkin-leader-one-nation-victoria-state-election-politics-ntwnfb",
-      "source": "Guardian world news",
-      "published_at": "2026-11-30T00:34:39+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "Flights delayed across US on one of busiest travel days of the year",
-      "url": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC U.S. and Canada",
-      "published_at": "2026-11-30T00:31:37+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "Why Argentina’s Congress passed gambling restrictions after years of delay",
-      "url": "https://www.aljazeera.com/news/2026/11/30/why-argentinas-congress-passed-gambling-restrictions-after-years-of-delay?traffic_source=rss",
+      "title": "Four children among 23 migrants found dead after boat sinks off Tunisia",
+      "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
       "source": "Al Jazeera world news",
-      "published_at": "2026-11-30T00:29:00+00:00",
+      "published_at": "2026-12-04T23:02:12+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "Beau Lamarre-Condon’s mother visited son in jail more than 80 times and spoke with him in code, court hears",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/30/beau-lamarre-condon-mother-coleen-lamarre-spoke-code-court-hears-ntwnfb",
+      "title": "Tunisia: At least 23 people dead after migrant boat capsizes",
+      "url": "https://www.dw.com/en/tunisia-at-least-23-people-dead-after-migrant-boat-capsizes/a-80147052?maca=en-rss-en-all-1573-rdf",
+      "source": "DW / Germany",
+      "published_at": "2026-12-04T23:02:00+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
       "source": "Guardian world news",
-      "published_at": "2026-11-30T00:27:21+00:00",
+      "published_at": "2026-12-04T22:58:14+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "Police chief's Interpol trip aims to block arrest warrants against Ben-Gvir, Israeli officials",
-      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916535",
+      "title": "Jensen Huang scandal shows growing rift between Trump and Republicans",
+      "url": "https://www.channelnewsasia.com/world/jensen-huang-nvidia-trump-republicans-6606226",
+      "source": "CNA / Singapore",
+      "published_at": "2026-12-04T22:58:00+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "Chinese state-controlled firm holds stake in key Nvidia chip distributor VSTECS - report",
+      "url": "https://www.jpost.com/business-and-innovation/article-917141",
       "source": "Jerusalem Post Headlines",
-      "published_at": "2026-11-30T00:25:50+00:00",
+      "published_at": "2026-12-04T22:56:03+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "Abalone fishers call on regulator to reject antibiotic request from salmon industry",
-      "url": "https://www.abc.net.au/news/2026-11-30/tas-abalone-salmon-tas-florfenicol-permit-application/107441328",
-      "source": "ABC / Australia",
-      "published_at": "2026-11-30T00:19:52+00:00",
+      "title": "Eisenkot faces possible Yashar revolt over haredi conscription deal, Arab-backed minority gov't",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917144",
+      "source": "Jerusalem Post Headlines",
+      "published_at": "2026-12-04T22:46:00+00:00",
       "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "Disney Princess purge that exploded into a classroom culture war",
+      "url": "https://www.abc.net.au/news/2026-12-05/alarm-bells-nt-minister-cuts-womens-studies-course/107459224",
+      "source": "ABC / Australia",
+      "published_at": "2026-12-04T22:32:40+00:00",
+      "topic": "conflict",
       "kind": "News report"
     }
   ],
