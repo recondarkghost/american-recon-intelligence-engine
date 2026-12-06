@@ -1,85 +1,85 @@
 {
-  "show_date": "2026-12-04",
-  "prepared_at": "2026-12-04T23:15:17.394022+00:00",
+  "show_date": "2026-12-05",
+  "prepared_at": "2026-12-06T02:40:26.997604+00:00",
   "reports": [
     {
-      "title": "San Antonio police say a person shot by ICE officer is hospitalized in critical condition",
-      "url": "https://www.pbs.org/newshour/nation/san-antonio-police-say-a-person-shot-by-ice-officer-is-hospitalized-in-critical-condition",
-      "source": "PBS NewsHour",
-      "published_at": "2026-12-04T23:09:16+00:00",
+      "title": "US defense chief presses Congress for massive $1.5 trillion defense budget for Pentagon",
+      "url": "https://www.jpost.com/international/article-917216",
+      "source": "Jerusalem Post Headlines",
+      "published_at": "2026-12-06T02:33:46+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "How a sailing community has been built around inclusion, belonging",
-      "url": "https://www.abc.net.au/news/2026-12-05/townsville-disability-sailing-club-reinvents-itself/107446504",
-      "source": "ABC / Australia",
-      "published_at": "2026-12-04T23:07:09+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "US Supreme Court clears way for Fort Hood shooter's execution",
-      "url": "https://www.channelnewsasia.com/world/us-supreme-court-clears-way-fort-hood-shooters-execution-6605931",
-      "source": "CNA / Singapore",
-      "published_at": "2026-12-04T23:04:25+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "Four children among 23 migrants found dead after boat sinks off Tunisia",
-      "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
+      "title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
+      "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
       "source": "Al Jazeera world news",
-      "published_at": "2026-12-04T23:02:12+00:00",
+      "published_at": "2026-12-06T02:28:16+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "Tunisia: At least 23 people dead after migrant boat capsizes",
-      "url": "https://www.dw.com/en/tunisia-at-least-23-people-dead-after-migrant-boat-capsizes/a-80147052?maca=en-rss-en-all-1573-rdf",
-      "source": "DW / Germany",
-      "published_at": "2026-12-04T23:02:00+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
-      "url": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
-      "source": "Guardian world news",
-      "published_at": "2026-12-04T22:58:14+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "Jensen Huang scandal shows growing rift between Trump and Republicans",
-      "url": "https://www.channelnewsasia.com/world/jensen-huang-nvidia-trump-republicans-6606226",
+      "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says",
+      "url": "https://www.channelnewsasia.com/world/russia-unlikely-weigh-deal-end-ukraine-war-until-spring-cia-chief-says-6607396",
       "source": "CNA / Singapore",
-      "published_at": "2026-12-04T22:58:00+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "Chinese state-controlled firm holds stake in key Nvidia chip distributor VSTECS - report",
-      "url": "https://www.jpost.com/business-and-innovation/article-917141",
-      "source": "Jerusalem Post Headlines",
-      "published_at": "2026-12-04T22:56:03+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "Eisenkot faces possible Yashar revolt over haredi conscription deal, Arab-backed minority gov't",
-      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917144",
-      "source": "Jerusalem Post Headlines",
-      "published_at": "2026-12-04T22:46:00+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "Disney Princess purge that exploded into a classroom culture war",
-      "url": "https://www.abc.net.au/news/2026-12-05/alarm-bells-nt-minister-cuts-womens-studies-course/107459224",
-      "source": "ABC / Australia",
-      "published_at": "2026-12-04T22:32:40+00:00",
+      "published_at": "2026-12-06T02:27:00+00:00",
       "topic": "conflict",
+      "kind": "News report"
+    },
+    {
+      "title": "Grenade injures Lebanese security forces during Hezbollah protests",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
+      "source": "Al Jazeera world news",
+      "published_at": "2026-12-06T02:19:56+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "Human remains found in search for missing surfer after suspected shark attack on NSW south coast",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
+      "source": "Guardian world news",
+      "published_at": "2026-12-06T02:05:51+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "Two people die after charter boat capsizes off Bellarine Peninsula",
+      "url": "https://www.abc.net.au/news/2026-12-06/charter-boat-barwon-heads-deaths-victoria-police/107467296",
+      "source": "ABC / Australia",
+      "published_at": "2026-12-06T02:00:08+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "Germany's Merz ‘deeply ashamed’ of rising antisemitism ahead of Hanukkah survivor event",
+      "url": "https://www.jpost.com/diaspora/antisemitism/article-917215",
+      "source": "Jerusalem Post Headlines",
+      "published_at": "2026-12-06T01:57:19+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "Runner's disqualification from national half marathon sparks controversy over competition rules",
+      "url": "https://www.channelnewsasia.com/singapore/singapore-athletics-disqualification-athlete-half-run-marathon-6606881",
+      "source": "CNA / Singapore",
+      "published_at": "2026-12-06T01:56:16+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "Amputation or experimental surgery? A tough decision for this boy's parents",
+      "url": "https://www.abc.net.au/news/health/2026-12-06/sarcoma-cancer-treatment-leg-grow/107442816",
+      "source": "ABC / Australia",
+      "published_at": "2026-12-06T01:49:21+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "Human remains found after shark attack on surfer in Australia",
+      "url": "https://www.dw.com/en/human-remains-found-after-shark-attack-on-surfer-in-australia/a-80151431?maca=en-rss-en-all-1573-rdf",
+      "source": "DW / Germany",
+      "published_at": "2026-12-06T01:49:00+00:00",
+      "topic": "News",
       "kind": "News report"
     }
   ],
