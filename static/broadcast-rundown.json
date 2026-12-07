@@ -1,84 +1,84 @@
 {
-  "show_date": "2026-12-05",
-  "prepared_at": "2026-12-06T02:40:26.997604+00:00",
+  "show_date": "2026-12-06",
+  "prepared_at": "2026-12-07T01:07:06.384014+00:00",
   "reports": [
     {
-      "title": "US defense chief presses Congress for massive $1.5 trillion defense budget for Pentagon",
-      "url": "https://www.jpost.com/international/article-917216",
-      "source": "Jerusalem Post Headlines",
-      "published_at": "2026-12-06T02:33:46+00:00",
-      "topic": "News",
+      "title": "New flood early warning system brings hope to Warmun community",
+      "url": "https://www.abc.net.au/news/2026-12-07/new-early-flood-warning-system-warmun-wa/107457082",
+      "source": "ABC / Australia",
+      "published_at": "2026-12-07T01:00:48+00:00",
+      "topic": "weather",
       "kind": "News report"
     },
     {
-      "title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
-      "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
-      "source": "Al Jazeera world news",
-      "published_at": "2026-12-06T02:28:16+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says",
-      "url": "https://www.channelnewsasia.com/world/russia-unlikely-weigh-deal-end-ukraine-war-until-spring-cia-chief-says-6607396",
+      "title": "CNA Now: Israel's Eisenkot seeks to oust Netanyahu with new government, plus other news as it happens",
+      "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-7-live-blog-6608336",
       "source": "CNA / Singapore",
-      "published_at": "2026-12-06T02:27:00+00:00",
+      "published_at": "2026-12-07T01:00:02+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "New coach out to prevent AFLW player exodus from struggling Saints",
+      "url": "https://www.abc.net.au/news/2026-12-07/st-kilda-saints-coach-phil-lovett-aflw-trade-exodus/107469444",
+      "source": "ABC / Australia",
+      "published_at": "2026-12-07T00:48:57+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "Jacinta Nampijinpa Price to pay $150,000 in damages for defamation against Indigenous leader",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/jacinta-nampijinpa-price-to-pay-150000-in-damages-for-defamation-against-indigenous-leader-ntwnfb",
+      "source": "Guardian world news",
+      "published_at": "2026-12-07T00:47:03+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC world news",
+      "published_at": "2026-12-07T00:45:21+00:00",
       "topic": "conflict",
       "kind": "News report"
     },
     {
-      "title": "Grenade injures Lebanese security forces during Hezbollah protests",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
+      "title": "US military launches another boat strike in Caribbean Sea, killing two",
+      "url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
       "source": "Al Jazeera world news",
-      "published_at": "2026-12-06T02:19:56+00:00",
+      "published_at": "2026-12-07T00:40:11+00:00",
+      "topic": "conflict",
+      "kind": "News report"
+    },
+    {
+      "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published_at": "2026-12-07T00:28:13+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "Human remains found in search for missing surfer after suspected shark attack on NSW south coast",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
-      "source": "Guardian world news",
-      "published_at": "2026-12-06T02:05:51+00:00",
+      "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC world news",
+      "published_at": "2026-12-07T00:05:38+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "Two people die after charter boat capsizes off Bellarine Peninsula",
-      "url": "https://www.abc.net.au/news/2026-12-06/charter-boat-barwon-heads-deaths-victoria-police/107467296",
-      "source": "ABC / Australia",
-      "published_at": "2026-12-06T02:00:08+00:00",
+      "title": "Dodging rounds and ditching impulse buys – three ways to save in December",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published_at": "2026-12-07T00:05:33+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "Germany's Merz ‘deeply ashamed’ of rising antisemitism ahead of Hanukkah survivor event",
-      "url": "https://www.jpost.com/diaspora/antisemitism/article-917215",
-      "source": "Jerusalem Post Headlines",
-      "published_at": "2026-12-06T01:57:19+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "Runner's disqualification from national half marathon sparks controversy over competition rules",
-      "url": "https://www.channelnewsasia.com/singapore/singapore-athletics-disqualification-athlete-half-run-marathon-6606881",
-      "source": "CNA / Singapore",
-      "published_at": "2026-12-06T01:56:16+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "Amputation or experimental surgery? A tough decision for this boy's parents",
-      "url": "https://www.abc.net.au/news/health/2026-12-06/sarcoma-cancer-treatment-leg-grow/107442816",
-      "source": "ABC / Australia",
-      "published_at": "2026-12-06T01:49:21+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "Human remains found after shark attack on surfer in Australia",
-      "url": "https://www.dw.com/en/human-remains-found-after-shark-attack-on-surfer-in-australia/a-80151431?maca=en-rss-en-all-1573-rdf",
-      "source": "DW / Germany",
-      "published_at": "2026-12-06T01:49:00+00:00",
+      "title": "Justice on wheels: Inside Harare’s new mobile courtroom",
+      "url": "https://www.aljazeera.com/news/2026/12/7/justice-on-wheels-inside-harares-new-mobile-courtroom?traffic_source=rss",
+      "source": "Al Jazeera world news",
+      "published_at": "2026-12-07T00:04:59+00:00",
       "topic": "News",
       "kind": "News report"
     }
