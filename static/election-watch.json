@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T20:37:22.057436+00:00",
+  "checked_at": "2026-12-09T05:04:14.778691+00:00",
   "election_date": "2026-11-03",
   "model_version": "1.2-current-polls-trend-unvalidated",
   "races": [
@@ -41,47 +41,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
-    },
-    {
-      "id": "senate:AL:a58c75c1-3077-4166-b423-7fc106199529",
-      "office": "senate",
-      "state": "AL",
-      "seat": "",
-      "race_id": "a58c75c1-3077-4166-b423-7fc106199529",
-      "dem": "Everett Wess",
-      "rep": "Barry Moore",
-      "dem_poll": 39.5,
-      "rep_poll": 47.8,
-      "margin": -8.3,
-      "dem_win": null,
-      "rep_win": null,
-      "sigma": 6.84,
-      "pollsters": 1,
-      "effective_polls": 1.0,
-      "latest_poll": "2026-10-24",
-      "status": "Pre-election model stopped; consult official election results",
-      "polls": [
-        {
-          "pollster_name": "Blueprint Polling",
-          "end": "2026-10-24",
-          "dem_pct": 39.5,
-          "rep_pct": 47.8,
-          "n": 695.0,
-          "url": "https://www.chismstrategies.com/field-notes/new-alabama-poll-governors-race-a-toss-up-as-tuberville-edges-jones-48--45",
-          "internal": false
-        }
-      ],
-      "trend_adjustment": 0.0,
-      "trend_pollsters": 0,
-      "model_basis": "Current polls; trend evidence insufficient",
-      "evidence_level": "Low: fewer than 3 pollsters or effective polls below 2",
-      "forecast_margin": -8.3,
-      "prior_margin": null,
-      "prior_weight": 0.0,
-      "historical_source": null,
-      "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "senate:AR:8815ec42-9966-4a24-8d13-e9e88e52747f",
@@ -121,7 +81,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "senate:CO:fe24b75f-0b09-4c0a-afdf-805b480929f7",
@@ -161,7 +121,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "senate:FL:b59d96b4-5318-4497-a4d1-9bd83217ac76",
@@ -273,7 +233,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "senate:GA:00fd3a01-c10a-4a40-89fd-9b97bcc17d82",
@@ -322,7 +282,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "senate:IA:6504c9a1-f6af-4517-8475-b563a47234cf",
@@ -398,7 +358,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "senate:IL:3be1195b-6fc6-42c2-b5cd-8605748da86a",
@@ -447,7 +407,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "senate:KS:5cb51572-4167-49a2-b7a6-eec3fa3a1945",
@@ -541,7 +501,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "senate:LA:08728cf9-27d9-4d84-8a37-2168f60a35cb",
@@ -581,7 +541,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "senate:MA:98240db9-3ce6-4ded-8a07-afc3f0903c21",
@@ -621,7 +581,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "senate:ME:eea2d6d6-bcb0-4fe7-b1da-ec22a14df253",
@@ -733,7 +693,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "senate:MI:8069ba7e-4ac6-449d-ae1e-f7fc5dee4a19",
@@ -872,7 +832,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "senate:MN:fd4a6546-ff73-46f2-a9df-6f92f6f959a8",
@@ -957,7 +917,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "senate:NC:70395c5f-9aee-4a8f-a647-b656d0f894a3",
@@ -1024,7 +984,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "senate:NH:85026c96-181d-4074-b438-5798d23c7077",
@@ -1082,7 +1042,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "senate:NM:77777465-3b79-4824-bc90-a88a503b985d",
@@ -1122,7 +1082,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "senate:OH:df65b49b-388c-4867-ab75-d8e2a78ed5ea",
@@ -1132,14 +1092,14 @@
       "race_id": "df65b49b-388c-4867-ab75-d8e2a78ed5ea",
       "dem": "Sherrod Brown",
       "rep": "Jon Husted",
-      "dem_poll": 48.6,
-      "rep_poll": 45.9,
+      "dem_poll": 48.7,
+      "rep_poll": 46.0,
       "margin": 2.7,
       "dem_win": null,
       "rep_win": null,
-      "sigma": 4.27,
-      "pollsters": 11,
-      "effective_polls": 9.71,
+      "sigma": 4.28,
+      "pollsters": 10,
+      "effective_polls": 9.27,
       "latest_poll": "2026-11-01",
       "status": "Pre-election model stopped; consult official election results",
       "polls": [
@@ -1232,27 +1192,18 @@
           "n": 500.0,
           "url": "https://www.suffolk.edu/academics/research-at-suffolk/political-research-center/polls/other-states#collapse-October-28-2026-Ohio-Governor-and-US-Senate-with-USA-TODAY-Network-Ohio",
           "internal": false
-        },
-        {
-          "pollster_name": "Concord Public Opinion Partners",
-          "end": "2026-10-24",
-          "dem_pct": 46.0,
-          "rep_pct": 42.0,
-          "n": 469.0,
-          "url": "https://concordpublicopinionpartners.org/polls/ohio-ge-2026-oct",
-          "internal": true
         }
       ],
       "trend_adjustment": 0.0,
       "trend_pollsters": 0,
       "model_basis": "Current polls; trend evidence insufficient",
       "evidence_level": "Multiple pollsters; calibration still untested",
-      "forecast_margin": 2.73,
+      "forecast_margin": 2.7,
       "prior_margin": null,
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "senate:SC:15314566-c454-4722-b119-8ac87efa2e93",
@@ -1262,14 +1213,14 @@
       "race_id": "15314566-c454-4722-b119-8ac87efa2e93",
       "dem": "Annie Andrews",
       "rep": "Darline Graham",
-      "dem_poll": 46.8,
-      "rep_poll": 48.0,
-      "margin": -1.2,
+      "dem_poll": 46.7,
+      "rep_poll": 47.0,
+      "margin": -0.3,
       "dem_win": null,
       "rep_win": null,
-      "sigma": 4.48,
-      "pollsters": 5,
-      "effective_polls": 4.72,
+      "sigma": 4.58,
+      "pollsters": 4,
+      "effective_polls": 3.74,
       "latest_poll": "2026-11-01",
       "status": "Pre-election model stopped; consult official election results",
       "polls": [
@@ -1308,27 +1259,18 @@
           "n": 895.0,
           "url": "https://www.foxcarolina.com/2026/10/26/new-poll-shows-neck-and-neck-senate-race-double-digit-lead-governor-sc-midterms/",
           "internal": false
-        },
-        {
-          "pollster_name": "East Carolina University Center for Survey Research",
-          "end": "2026-10-24",
-          "dem_pct": 47.3,
-          "rep_pct": 51.2,
-          "n": 955.0,
-          "url": "https://surveyresearch-ecu.reportablenews.com/pr/ecu-poll-finds-graham-leading-andrews-by-four-points",
-          "internal": false
         }
       ],
       "trend_adjustment": 0.0,
       "trend_pollsters": 0,
       "model_basis": "Current polls; trend evidence insufficient",
       "evidence_level": "Multiple pollsters; calibration still untested",
-      "forecast_margin": -1.15,
+      "forecast_margin": -0.3,
       "prior_margin": null,
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "senate:TN:2e5552a3-47dc-4697-9f59-f2ec3af08c69",
@@ -1368,7 +1310,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "senate:TX:d99dd21d-c466-4b21-b6cc-5018468d17de",
@@ -1525,7 +1467,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "house:AK:1a6333ce-cb11-4484-9abc-8b4e93aef172",
@@ -1574,7 +1516,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "house:AL:c5e7e34c-92d5-42b6-ad57-e5c784dcdf20",
@@ -1614,7 +1556,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "house:AZ:9e8a65f0-fe48-466c-a9e7-7294d4645cdd",
@@ -1654,7 +1596,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "house:CA:657a5e3c-f0ab-41ed-9f95-23cacfcb2bdc",
@@ -1694,7 +1636,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "house:CA:9ca8cff2-8c65-40af-8d46-e33ae5563a58",
@@ -1734,7 +1676,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "house:CA:3cbd0c4c-f073-481c-9380-66603077c5dd",
@@ -1774,7 +1716,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "house:FL:5363fdfe-9699-4e1a-aa3d-61394471f296",
@@ -1814,7 +1756,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "house:ME:6eda5a76-27ad-4e19-ba29-cb52553b4020",
@@ -1854,7 +1796,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "house:ME:c587aa21-f06f-47d6-ae64-ebbd9d0a43d7",
@@ -1894,7 +1836,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "house:MI:760ac9f7-8805-4a79-bb99-716c3b3309a9",
@@ -1934,7 +1876,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "house:MN:88e4b99a-494c-46f3-9805-131a4529923c",
@@ -1974,7 +1916,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "house:MO:9fc28897-7a41-4c9c-8288-07e3fe08ff34",
@@ -2014,7 +1956,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "house:MT:f34abca0-d7c7-44c0-a113-a8978a9dad47",
@@ -2054,7 +1996,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "house:NH:8772ab65-140c-4d53-8108-50b88b523dce",
@@ -2094,7 +2036,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "house:NH:10137906-94cd-42be-933a-74f28309d24f",
@@ -2134,7 +2076,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "house:VA:b4ed2906-ddb9-4b3a-880e-b8443d5dcc16",
@@ -2174,47 +2116,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
-    },
-    {
-      "id": "governor:AL:ff4ece22-ea3e-48ca-9955-d0e4c01d8e3a",
-      "office": "governor",
-      "state": "AL",
-      "seat": "",
-      "race_id": "ff4ece22-ea3e-48ca-9955-d0e4c01d8e3a",
-      "dem": "Doug Jones",
-      "rep": "Tommy Tuberville",
-      "dem_poll": 44.9,
-      "rep_poll": 47.9,
-      "margin": -3.0,
-      "dem_win": null,
-      "rep_win": null,
-      "sigma": 6.79,
-      "pollsters": 1,
-      "effective_polls": 1.0,
-      "latest_poll": "2026-10-24",
-      "status": "Pre-election model stopped; consult official election results",
-      "polls": [
-        {
-          "pollster_name": "Blueprint Polling",
-          "end": "2026-10-24",
-          "dem_pct": 44.9,
-          "rep_pct": 47.9,
-          "n": 695.0,
-          "url": "https://www.chismstrategies.com/field-notes/new-alabama-poll-governors-race-a-toss-up-as-tuberville-edges-jones-48--45",
-          "internal": false
-        }
-      ],
-      "trend_adjustment": 0.0,
-      "trend_pollsters": 0,
-      "model_basis": "Current polls; trend evidence insufficient",
-      "evidence_level": "Low: fewer than 3 pollsters or effective polls below 2",
-      "forecast_margin": -3.0,
-      "prior_margin": null,
-      "prior_weight": 0.0,
-      "historical_source": null,
-      "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "governor:AZ:118daea0-3ebb-4a32-af77-bb896d1c7e6d",
@@ -2281,7 +2183,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "governor:CA:6d765d6a-c857-4bea-b1fe-bf9bae0713a1",
@@ -2291,14 +2193,14 @@
       "race_id": "6d765d6a-c857-4bea-b1fe-bf9bae0713a1",
       "dem": "Xavier Becerra",
       "rep": "Steve Hilton",
-      "dem_poll": 59.6,
-      "rep_poll": 34.2,
-      "margin": 25.4,
+      "dem_poll": 61.9,
+      "rep_poll": 35.2,
+      "margin": 26.8,
       "dem_win": null,
       "rep_win": null,
-      "sigma": 4.7,
-      "pollsters": 3,
-      "effective_polls": 2.91,
+      "sigma": 6.18,
+      "pollsters": 2,
+      "effective_polls": 1.94,
       "latest_poll": "2026-10-31",
       "status": "Pre-election model stopped; consult official election results",
       "polls": [
@@ -2319,27 +2221,18 @@
           "n": 1477.0,
           "url": "https://www.latimes.com/california/story/2026-10-30/becerra-widens-lead-in-governors-race-as-voter-focus-shifts-to-trump-new-poll-shows",
           "internal": false
-        },
-        {
-          "pollster_name": "SurveyUSA",
-          "end": "2026-10-24",
-          "dem_pct": 54.0,
-          "rep_pct": 32.0,
-          "n": 799.0,
-          "url": "https://results.surveyusa.com/client/PollReport.aspx?g=b118a915-559d-4669-b870-8a3eae933903",
-          "internal": false
         }
       ],
       "trend_adjustment": 0.0,
       "trend_pollsters": 0,
       "model_basis": "Current polls; trend evidence insufficient",
-      "evidence_level": "Multiple pollsters; calibration still untested",
-      "forecast_margin": 25.37,
+      "evidence_level": "Low: fewer than 3 pollsters or effective polls below 2",
+      "forecast_margin": 26.75,
       "prior_margin": null,
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "governor:CO:db393a4f-5a08-4076-a593-57b0a89622db",
@@ -2379,7 +2272,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "governor:CT:53ee206c-198b-40d7-b3e5-9c2970c20843",
@@ -2419,7 +2312,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "governor:FL:5c30013f-cca8-40cc-bdbf-2dfb75c5214b",
@@ -2531,7 +2424,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "governor:GA:51846c5c-5e12-4a8c-bd23-e24dbcd12ef5",
@@ -2589,7 +2482,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "governor:IA:75a8a639-52be-4bd4-8d35-f46ea99c5786",
@@ -2656,7 +2549,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "governor:IL:120431fc-7a75-4bf8-b06a-e67a6d7732ec",
@@ -2705,7 +2598,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "governor:KS:87794e93-b6e9-4ae8-90f2-349d5ede05ca",
@@ -2799,7 +2692,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "governor:MA:f715ce1b-4cbf-42a3-baee-d2ed158596e3",
@@ -2839,7 +2732,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "governor:ME:c907ae73-739f-4b4d-af3f-bd59c57ed993",
@@ -2951,7 +2844,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "governor:MI:8f54223a-e319-4635-b757-4e45fc86c856",
@@ -3063,7 +2956,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "governor:MN:3450e89a-4d4b-454e-bd27-b92950f69af0",
@@ -3139,7 +3032,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "governor:NE:17ee3d2c-159b-45f4-b3bb-5ba1b867bee9",
@@ -3188,7 +3081,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "governor:NH:aa4c8492-41ef-43e6-8771-ad6f1238b696",
@@ -3246,7 +3139,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "governor:NM:8c21109e-b56d-4126-81d7-88b555c9cec3",
@@ -3286,7 +3179,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "governor:NV:3d1bb307-25e7-4313-a1a0-142ed01dd9fd",
@@ -3335,7 +3228,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "governor:NY:830006b7-3338-4479-91e2-6676f21dde7f",
@@ -3384,7 +3277,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "governor:OH:f53d2c84-3d3b-451a-ad32-a0355ffaeae9",
@@ -3395,13 +3288,13 @@
       "dem": "Amy Acton",
       "rep": "Vivek Ramaswamy",
       "dem_poll": 50.0,
-      "rep_poll": 45.0,
-      "margin": 5.0,
+      "rep_poll": 45.2,
+      "margin": 4.8,
       "dem_win": null,
       "rep_win": null,
       "sigma": 4.27,
-      "pollsters": 10,
-      "effective_polls": 8.89,
+      "pollsters": 9,
+      "effective_polls": 8.46,
       "latest_poll": "2026-11-01",
       "status": "Pre-election model stopped; consult official election results",
       "polls": [
@@ -3485,27 +3378,18 @@
           "n": 500.0,
           "url": "https://www.suffolk.edu/academics/research-at-suffolk/political-research-center/polls/other-states#collapse-October-28-2026-Ohio-Governor-and-US-Senate-with-USA-TODAY-Network-Ohio",
           "internal": false
-        },
-        {
-          "pollster_name": "Concord Public Opinion Partners",
-          "end": "2026-10-24",
-          "dem_pct": 49.0,
-          "rep_pct": 39.0,
-          "n": 469.0,
-          "url": "https://concordpublicopinionpartners.org/polls/ohio-ge-2026-oct",
-          "internal": true
         }
       ],
       "trend_adjustment": 0.0,
       "trend_pollsters": 0,
       "model_basis": "Current polls; trend evidence insufficient",
       "evidence_level": "Multiple pollsters; calibration still untested",
-      "forecast_margin": 4.96,
+      "forecast_margin": 4.81,
       "prior_margin": null,
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "governor:PA:85f663f1-ccfd-4b88-991f-d204dbaec233",
@@ -3545,7 +3429,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "governor:RI:f1a05535-a07c-4c91-bc78-41280b96f1a8",
@@ -3585,7 +3469,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "governor:SC:5fd56fa3-965a-4bb0-97c9-e2224a12dedb",
@@ -3652,7 +3536,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "governor:SD:e8910f80-95a1-4fdf-b402-379938f2a1a1",
@@ -3692,7 +3576,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "governor:TN:a48ea5a3-9d42-4555-a32b-c10094ad634a",
@@ -3732,7 +3616,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "governor:TX:fe1f0a9f-398c-415d-a0f1-74b42972f5db",
@@ -3871,7 +3755,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "governor:VT:0cfd4c9a-8767-4d53-bc7b-33584b6c53e5",
@@ -3920,7 +3804,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     },
     {
       "id": "governor:WI:21105b67-0435-425e-a9ef-284ab91297b8",
@@ -3960,7 +3844,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-08T20:37:18.077252+00:00"
+      "collected_at": "2026-12-09T05:04:12.510234+00:00"
     }
   ],
   "source_checks": [
@@ -3969,7 +3853,7 @@
       "ok": true,
       "truncated": false,
       "downloaded": 945,
-      "usable": 109,
+      "usable": 106,
       "rejected": 0
     },
     {
@@ -3977,7 +3861,7 @@
       "ok": true,
       "truncated": true,
       "downloaded": 1200,
-      "usable": 48,
+      "usable": 47,
       "rejected": 0
     },
     {
@@ -3985,7 +3869,7 @@
       "ok": true,
       "truncated": false,
       "downloaded": 1049,
-      "usable": 113,
+      "usable": 110,
       "rejected": 0
     }
   ],
