@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T16:41:56.886157+00:00",
+  "checked_at": "2026-12-12T08:27:07.261599+00:00",
   "election_date": "2026-11-03",
   "model_version": "1.2-current-polls-trend-unvalidated",
   "races": [
@@ -41,7 +41,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "senate:AR:8815ec42-9966-4a24-8d13-e9e88e52747f",
@@ -81,7 +81,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "senate:CO:fe24b75f-0b09-4c0a-afdf-805b480929f7",
@@ -121,7 +121,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "senate:FL:b59d96b4-5318-4497-a4d1-9bd83217ac76",
@@ -131,14 +131,14 @@
       "race_id": "b59d96b4-5318-4497-a4d1-9bd83217ac76",
       "dem": "Angie Nixon",
       "rep": "Ashley Moody",
-      "dem_poll": 43.5,
-      "rep_poll": 49.6,
-      "margin": -6.2,
+      "dem_poll": 42.9,
+      "rep_poll": 49.4,
+      "margin": -6.5,
       "dem_win": null,
       "rep_win": null,
-      "sigma": 4.3,
-      "pollsters": 8,
-      "effective_polls": 7.69,
+      "sigma": 4.38,
+      "pollsters": 6,
+      "effective_polls": 5.85,
       "latest_poll": "2026-11-02",
       "status": "Pre-election model stopped; consult official election results",
       "polls": [
@@ -195,36 +195,18 @@
           "n": 500.0,
           "url": "https://palafoxproductions.com/new-florida-statewide-poll-for-november-election/",
           "internal": false
-        },
-        {
-          "pollster_name": "St. Pete Polls",
-          "end": "2026-10-27",
-          "dem_pct": 44.7,
-          "rep_pct": 49.0,
-          "n": 916.0,
-          "url": "https://floridapolitics.com/archives/827489-final-st-pete-polls-ashley-moody-holds-49-to-45-over-angie-nixon-with-a-cushion-that-shrinks-if-republicans-stay-home/",
-          "internal": false
-        },
-        {
-          "pollster_name": "ActiVote",
-          "end": "2026-10-27",
-          "dem_pct": 47.0,
-          "rep_pct": 53.0,
-          "n": 400.0,
-          "url": "https://www.activote.net/polls/2026/fl-u-s-senate/2026-10-27/",
-          "internal": false
         }
       ],
       "trend_adjustment": 0.0,
       "trend_pollsters": 0,
       "model_basis": "Current polls; trend evidence insufficient",
       "evidence_level": "Multiple pollsters; calibration still untested",
-      "forecast_margin": -6.17,
+      "forecast_margin": -6.47,
       "prior_margin": null,
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "senate:GA:00fd3a01-c10a-4a40-89fd-9b97bcc17d82",
@@ -273,7 +255,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "senate:IA:6504c9a1-f6af-4517-8475-b563a47234cf",
@@ -349,7 +331,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "senate:IL:3be1195b-6fc6-42c2-b5cd-8605748da86a",
@@ -398,7 +380,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "senate:KS:5cb51572-4167-49a2-b7a6-eec3fa3a1945",
@@ -474,7 +456,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "senate:LA:08728cf9-27d9-4d84-8a37-2168f60a35cb",
@@ -514,7 +496,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "senate:MA:98240db9-3ce6-4ded-8a07-afc3f0903c21",
@@ -554,7 +536,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "senate:ME:eea2d6d6-bcb0-4fe7-b1da-ec22a14df253",
@@ -564,14 +546,14 @@
       "race_id": "eea2d6d6-bcb0-4fe7-b1da-ec22a14df253",
       "dem": "Troy Jackson",
       "rep": "Susan Collins",
-      "dem_poll": 51.5,
-      "rep_poll": 46.2,
+      "dem_poll": 51.7,
+      "rep_poll": 46.3,
       "margin": 5.4,
       "dem_win": null,
       "rep_win": null,
-      "sigma": 4.36,
-      "pollsters": 7,
-      "effective_polls": 6.74,
+      "sigma": 4.42,
+      "pollsters": 6,
+      "effective_polls": 5.87,
       "latest_poll": "2026-11-01",
       "status": "Pre-election model stopped; consult official election results",
       "polls": [
@@ -628,27 +610,18 @@
           "n": 1501.0,
           "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_me_20261026_lv.pdf",
           "internal": false
-        },
-        {
-          "pollster_name": "Data for Progress",
-          "end": "2026-10-27",
-          "dem_pct": 50.0,
-          "rep_pct": 45.0,
-          "n": 652.0,
-          "url": "https://www.dataforprogress.org/blog/2026/10/30/democratic-senate-candidates-lead-in-maine-michigan-and-texas",
-          "internal": false
         }
       ],
       "trend_adjustment": 0.0,
       "trend_pollsters": 0,
       "model_basis": "Current polls; trend evidence insufficient",
       "evidence_level": "Multiple pollsters; calibration still untested",
-      "forecast_margin": 5.36,
+      "forecast_margin": 5.39,
       "prior_margin": null,
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "senate:MI:8069ba7e-4ac6-449d-ae1e-f7fc5dee4a19",
@@ -658,14 +631,14 @@
       "race_id": "8069ba7e-4ac6-449d-ae1e-f7fc5dee4a19",
       "dem": "Abdul El-Sayed",
       "rep": "Mike Rogers",
-      "dem_poll": 50.9,
-      "rep_poll": 45.2,
-      "margin": 5.7,
+      "dem_poll": 51.1,
+      "rep_poll": 45.7,
+      "margin": 5.4,
       "dem_win": null,
       "rep_win": null,
-      "sigma": 4.3,
-      "pollsters": 10,
-      "effective_polls": 9.06,
+      "sigma": 4.37,
+      "pollsters": 8,
+      "effective_polls": 7.2,
       "latest_poll": "2026-11-02",
       "status": "Pre-election model stopped; consult official election results",
       "polls": [
@@ -740,36 +713,18 @@
           "n": 2088.0,
           "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_mi_20261026_lv.pdf",
           "internal": false
-        },
-        {
-          "pollster_name": "CNN/SSRS",
-          "end": "2026-10-27",
-          "dem_pct": 49.0,
-          "rep_pct": 42.0,
-          "n": 768.0,
-          "url": "https://edition.cnn.com/2026/10/29/politics/cnn-polls-michigan-maine-texas-kansas-senate-races-midterms-vis",
-          "internal": false
-        },
-        {
-          "pollster_name": "Mitchell Research & Communications",
-          "end": "2026-10-27",
-          "dem_pct": 51.0,
-          "rep_pct": 44.0,
-          "n": 636.0,
-          "url": "https://www.cbsnews.com/detroit/news/el-sayed-widens-lead-rogers-michigan-senate-poll/",
-          "internal": false
         }
       ],
       "trend_adjustment": 0.0,
       "trend_pollsters": 0,
       "model_basis": "Current polls; trend evidence insufficient",
       "evidence_level": "Multiple pollsters; calibration still untested",
-      "forecast_margin": 5.68,
+      "forecast_margin": 5.42,
       "prior_margin": null,
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "senate:MN:fd4a6546-ff73-46f2-a9df-6f92f6f959a8",
@@ -845,7 +800,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "senate:NC:70395c5f-9aee-4a8f-a647-b656d0f894a3",
@@ -903,7 +858,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "senate:NH:85026c96-181d-4074-b438-5798d23c7077",
@@ -961,7 +916,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "senate:NM:77777465-3b79-4824-bc90-a88a503b985d",
@@ -1001,7 +956,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "senate:OH:df65b49b-388c-4867-ab75-d8e2a78ed5ea",
@@ -1113,7 +1068,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "senate:SC:15314566-c454-4722-b119-8ac87efa2e93",
@@ -1162,7 +1117,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "senate:TN:2e5552a3-47dc-4697-9f59-f2ec3af08c69",
@@ -1202,7 +1157,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "senate:TX:d99dd21d-c466-4b21-b6cc-5018468d17de",
@@ -1213,13 +1168,13 @@
       "dem": "James Talarico",
       "rep": "Ken Paxton",
       "dem_poll": 49.8,
-      "rep_poll": 46.2,
-      "margin": 3.6,
+      "rep_poll": 46.4,
+      "margin": 3.4,
       "dem_win": null,
       "rep_win": null,
-      "sigma": 4.22,
-      "pollsters": 11,
-      "effective_polls": 10.22,
+      "sigma": 4.26,
+      "pollsters": 9,
+      "effective_polls": 8.34,
       "latest_poll": "2026-11-02",
       "status": "Pre-election model stopped; consult official election results",
       "polls": [
@@ -1303,36 +1258,18 @@
           "n": 400.0,
           "url": "https://www.activote.net/polls/2026/tx-u-s-senate/2026-10-29/",
           "internal": false
-        },
-        {
-          "pollster_name": "CNN/SSRS",
-          "end": "2026-10-27",
-          "dem_pct": 49.0,
-          "rep_pct": 43.0,
-          "n": 923.0,
-          "url": "https://edition.cnn.com/2026/10/29/politics/cnn-polls-michigan-maine-texas-kansas-senate-races-midterms-vis",
-          "internal": false
-        },
-        {
-          "pollster_name": "A2 Insights",
-          "end": "2026-10-27",
-          "dem_pct": 50.2,
-          "rep_pct": 47.2,
-          "n": 631.0,
-          "url": "https://drive.google.com/file/d/1UACnmnM84Dd1hU0l6iqHNgXkyh5oCelO/view",
-          "internal": false
         }
       ],
       "trend_adjustment": 0.0,
       "trend_pollsters": 0,
       "model_basis": "Current polls; trend evidence insufficient",
       "evidence_level": "Multiple pollsters; calibration still untested",
-      "forecast_margin": 3.6,
+      "forecast_margin": 3.41,
       "prior_margin": null,
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "house:AK:1a6333ce-cb11-4484-9abc-8b4e93aef172",
@@ -1381,7 +1318,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "house:AZ:9e8a65f0-fe48-466c-a9e7-7294d4645cdd",
@@ -1421,7 +1358,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "house:CA:9ca8cff2-8c65-40af-8d46-e33ae5563a58",
@@ -1461,87 +1398,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
-    },
-    {
-      "id": "house:CA:3cbd0c4c-f073-481c-9380-66603077c5dd",
-      "office": "house",
-      "state": "CA",
-      "seat": "48",
-      "race_id": "3cbd0c4c-f073-481c-9380-66603077c5dd",
-      "dem": "Marni von Wilpert",
-      "rep": "Jim Desmond",
-      "dem_poll": 52.0,
-      "rep_poll": 44.0,
-      "margin": 8.0,
-      "dem_win": null,
-      "rep_win": null,
-      "sigma": 7.24,
-      "pollsters": 1,
-      "effective_polls": 1.0,
-      "latest_poll": "2026-10-27",
-      "status": "Pre-election model stopped; consult official election results",
-      "polls": [
-        {
-          "pollster_name": "USC Democracy and Fair Elections Lab",
-          "end": "2026-10-27",
-          "dem_pct": 52.0,
-          "rep_pct": 44.0,
-          "n": 474.0,
-          "url": "https://www.thedemocracylab.com/ca-polling-2026",
-          "internal": false
-        }
-      ],
-      "trend_adjustment": 0.0,
-      "trend_pollsters": 0,
-      "model_basis": "Current polls; trend evidence insufficient",
-      "evidence_level": "Low: fewer than 3 pollsters or effective polls below 2",
-      "forecast_margin": 8.0,
-      "prior_margin": null,
-      "prior_weight": 0.0,
-      "historical_source": null,
-      "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
-    },
-    {
-      "id": "house:FL:5363fdfe-9699-4e1a-aa3d-61394471f296",
-      "office": "house",
-      "state": "FL",
-      "seat": "25",
-      "race_id": "5363fdfe-9699-4e1a-aa3d-61394471f296",
-      "dem": "Jared Moskowitz",
-      "rep": "Scott Singer",
-      "dem_poll": 47.0,
-      "rep_poll": 41.0,
-      "margin": 6.0,
-      "dem_win": null,
-      "rep_win": null,
-      "sigma": 7.13,
-      "pollsters": 1,
-      "effective_polls": 1.0,
-      "latest_poll": "2026-10-27",
-      "status": "Pre-election model stopped; consult official election results",
-      "polls": [
-        {
-          "pollster_name": "Public Policy Polling",
-          "end": "2026-10-27",
-          "dem_pct": 47.0,
-          "rep_pct": 41.0,
-          "n": 523.0,
-          "url": "https://x.com/cjwarnke/status/2115165777342972342",
-          "internal": true
-        }
-      ],
-      "trend_adjustment": 0.0,
-      "trend_pollsters": 0,
-      "model_basis": "Current polls; trend evidence insufficient",
-      "evidence_level": "Low: fewer than 3 pollsters or effective polls below 2",
-      "forecast_margin": 6.0,
-      "prior_margin": null,
-      "prior_weight": 0.0,
-      "historical_source": null,
-      "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "house:ME:6eda5a76-27ad-4e19-ba29-cb52553b4020",
@@ -1581,7 +1438,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "house:ME:c587aa21-f06f-47d6-ae64-ebbd9d0a43d7",
@@ -1621,7 +1478,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "house:MI:760ac9f7-8805-4a79-bb99-716c3b3309a9",
@@ -1661,7 +1518,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "house:MO:9fc28897-7a41-4c9c-8288-07e3fe08ff34",
@@ -1701,7 +1558,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "house:MT:f34abca0-d7c7-44c0-a113-a8978a9dad47",
@@ -1741,7 +1598,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "house:NH:8772ab65-140c-4d53-8108-50b88b523dce",
@@ -1781,7 +1638,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "house:NH:10137906-94cd-42be-933a-74f28309d24f",
@@ -1821,7 +1678,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "governor:AZ:118daea0-3ebb-4a32-af77-bb896d1c7e6d",
@@ -1831,14 +1688,14 @@
       "race_id": "118daea0-3ebb-4a32-af77-bb896d1c7e6d",
       "dem": "Katie Hobbs",
       "rep": "Andy Biggs",
-      "dem_poll": 50.0,
-      "rep_poll": 44.5,
-      "margin": 5.5,
+      "dem_poll": 50.7,
+      "rep_poll": 45.0,
+      "margin": 5.7,
       "dem_win": null,
       "rep_win": null,
-      "sigma": 4.75,
-      "pollsters": 3,
-      "effective_polls": 2.77,
+      "sigma": 6.54,
+      "pollsters": 2,
+      "effective_polls": 1.82,
       "latest_poll": "2026-10-29",
       "status": "Pre-election model stopped; consult official election results",
       "polls": [
@@ -1859,27 +1716,18 @@
           "n": 511.0,
           "url": "https://www.noblepredictiveinsights.com/post/az-poll-of-record-hobbs-6-yee-bucks-the-trend",
           "internal": false
-        },
-        {
-          "pollster_name": "Kreate Strategies",
-          "end": "2026-10-27",
-          "dem_pct": 48.27,
-          "rep_pct": 43.14,
-          "n": 900.0,
-          "url": "https://kstrat.net/press/arizona-2026-governor-hobbs-leads-biggs-october",
-          "internal": true
         }
       ],
       "trend_adjustment": 0.0,
       "trend_pollsters": 0,
       "model_basis": "Current polls; trend evidence insufficient",
-      "evidence_level": "Multiple pollsters; calibration still untested",
-      "forecast_margin": 5.5,
+      "evidence_level": "Low: fewer than 3 pollsters or effective polls below 2",
+      "forecast_margin": 5.66,
       "prior_margin": null,
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "governor:CA:6d765d6a-c857-4bea-b1fe-bf9bae0713a1",
@@ -1919,7 +1767,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "governor:CO:db393a4f-5a08-4076-a593-57b0a89622db",
@@ -1959,7 +1807,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "governor:CT:53ee206c-198b-40d7-b3e5-9c2970c20843",
@@ -1999,7 +1847,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "governor:FL:5c30013f-cca8-40cc-bdbf-2dfb75c5214b",
@@ -2009,14 +1857,14 @@
       "race_id": "5c30013f-cca8-40cc-bdbf-2dfb75c5214b",
       "dem": "David Jolly",
       "rep": "Byron Donalds",
-      "dem_poll": 44.2,
-      "rep_poll": 48.4,
-      "margin": -4.2,
+      "dem_poll": 44.0,
+      "rep_poll": 48.5,
+      "margin": -4.5,
       "dem_win": null,
       "rep_win": null,
-      "sigma": 4.32,
-      "pollsters": 8,
-      "effective_polls": 7.77,
+      "sigma": 4.36,
+      "pollsters": 7,
+      "effective_polls": 6.78,
       "latest_poll": "2026-11-02",
       "status": "Pre-election model stopped; consult official election results",
       "polls": [
@@ -2082,27 +1930,18 @@
           "n": 500.0,
           "url": "https://palafoxproductions.com/new-florida-statewide-poll-for-november-election/",
           "internal": false
-        },
-        {
-          "pollster_name": "St. Pete Polls",
-          "end": "2026-10-27",
-          "dem_pct": 45.5,
-          "rep_pct": 47.8,
-          "n": 916.0,
-          "url": "https://floridapolitics.com/archives/827489-final-st-pete-polls-ashley-moody-holds-49-to-45-over-angie-nixon-with-a-cushion-that-shrinks-if-republicans-stay-home/",
-          "internal": false
         }
       ],
       "trend_adjustment": 0.0,
       "trend_pollsters": 0,
       "model_basis": "Current polls; trend evidence insufficient",
       "evidence_level": "Multiple pollsters; calibration still untested",
-      "forecast_margin": -4.2,
+      "forecast_margin": -4.46,
       "prior_margin": null,
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "governor:GA:51846c5c-5e12-4a8c-bd23-e24dbcd12ef5",
@@ -2112,14 +1951,14 @@
       "race_id": "51846c5c-5e12-4a8c-bd23-e24dbcd12ef5",
       "dem": "Keisha Lance Bottoms",
       "rep": "Rick Jackson",
-      "dem_poll": 48.6,
-      "rep_poll": 47.4,
-      "margin": 1.1,
+      "dem_poll": 48.1,
+      "rep_poll": 47.6,
+      "margin": 0.5,
       "dem_win": null,
       "rep_win": null,
-      "sigma": 4.46,
-      "pollsters": 3,
-      "effective_polls": 2.71,
+      "sigma": 6.04,
+      "pollsters": 2,
+      "effective_polls": 1.84,
       "latest_poll": "2026-11-02",
       "status": "Pre-election model stopped; consult official election results",
       "polls": [
@@ -2140,27 +1979,18 @@
           "n": 450.0,
           "url": "https://researchco.ca/2026/11/02/midterms-2026-two/",
           "internal": false
-        },
-        {
-          "pollster_name": "State Navigate",
-          "end": "2026-10-27",
-          "dem_pct": 50.0,
-          "rep_pct": 47.0,
-          "n": 679.0,
-          "url": "https://articles.statenavigate.com/ga/keisha-lance-bottoms-holds-narrow-lead-in-georgia-governor-race/",
-          "internal": false
         }
       ],
       "trend_adjustment": 0.0,
       "trend_pollsters": 0,
       "model_basis": "Current polls; trend evidence insufficient",
-      "evidence_level": "Multiple pollsters; calibration still untested",
-      "forecast_margin": 1.15,
+      "evidence_level": "Low: fewer than 3 pollsters or effective polls below 2",
+      "forecast_margin": 0.55,
       "prior_margin": null,
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "governor:IA:75a8a639-52be-4bd4-8d35-f46ea99c5786",
@@ -2227,7 +2057,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "governor:IL:120431fc-7a75-4bf8-b06a-e67a6d7732ec",
@@ -2276,7 +2106,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "governor:KS:87794e93-b6e9-4ae8-90f2-349d5ede05ca",
@@ -2352,7 +2182,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "governor:MA:f715ce1b-4cbf-42a3-baee-d2ed158596e3",
@@ -2392,7 +2222,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "governor:ME:c907ae73-739f-4b4d-af3f-bd59c57ed993",
@@ -2402,14 +2232,14 @@
       "race_id": "c907ae73-739f-4b4d-af3f-bd59c57ed993",
       "dem": "Hannah Pingree",
       "rep": "Bobby Charles",
-      "dem_poll": 51.7,
-      "rep_poll": 41.0,
-      "margin": 10.6,
+      "dem_poll": 51.9,
+      "rep_poll": 41.5,
+      "margin": 10.5,
       "dem_win": null,
       "rep_win": null,
-      "sigma": 4.35,
-      "pollsters": 7,
-      "effective_polls": 6.74,
+      "sigma": 4.37,
+      "pollsters": 6,
+      "effective_polls": 5.87,
       "latest_poll": "2026-11-01",
       "status": "Pre-election model stopped; consult official election results",
       "polls": [
@@ -2466,27 +2296,18 @@
           "n": 1500.0,
           "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_me_20261026_lv.pdf",
           "internal": false
-        },
-        {
-          "pollster_name": "Data for Progress",
-          "end": "2026-10-27",
-          "dem_pct": 49.0,
-          "rep_pct": 37.0,
-          "n": 652.0,
-          "url": "https://www.dataforprogress.org/blog/2026/10/30/democratic-senate-candidates-lead-in-maine-michigan-and-texas",
-          "internal": false
         }
       ],
       "trend_adjustment": 0.0,
       "trend_pollsters": 0,
       "model_basis": "Current polls; trend evidence insufficient",
       "evidence_level": "Multiple pollsters; calibration still untested",
-      "forecast_margin": 10.63,
+      "forecast_margin": 10.48,
       "prior_margin": null,
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "governor:MI:8f54223a-e319-4635-b757-4e45fc86c856",
@@ -2496,14 +2317,14 @@
       "race_id": "8f54223a-e319-4635-b757-4e45fc86c856",
       "dem": "Jocelyn Benson",
       "rep": "John James",
-      "dem_poll": 51.8,
-      "rep_poll": 43.2,
+      "dem_poll": 52.0,
+      "rep_poll": 43.4,
       "margin": 8.6,
       "dem_win": null,
       "rep_win": null,
-      "sigma": 4.37,
-      "pollsters": 8,
-      "effective_polls": 7.27,
+      "sigma": 4.44,
+      "pollsters": 6,
+      "effective_polls": 5.41,
       "latest_poll": "2026-11-01",
       "status": "Pre-election model stopped; consult official election results",
       "polls": [
@@ -2560,36 +2381,18 @@
           "n": 2086.0,
           "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_mi_20261026_lv.pdf",
           "internal": false
-        },
-        {
-          "pollster_name": "CNN/SSRS",
-          "end": "2026-10-27",
-          "dem_pct": 53.0,
-          "rep_pct": 41.0,
-          "n": 768.0,
-          "url": "https://edition.cnn.com/2026/10/29/politics/cnn-polls-michigan-maine-texas-kansas-senate-races-midterms-vis",
-          "internal": false
-        },
-        {
-          "pollster_name": "Mitchell Research & Communications",
-          "end": "2026-10-27",
-          "dem_pct": 49.0,
-          "rep_pct": 44.0,
-          "n": 636.0,
-          "url": "https://www.cbsnews.com/detroit/news/el-sayed-widens-lead-rogers-michigan-senate-poll/",
-          "internal": false
         }
       ],
       "trend_adjustment": 0.0,
       "trend_pollsters": 0,
       "model_basis": "Current polls; trend evidence insufficient",
       "evidence_level": "Multiple pollsters; calibration still untested",
-      "forecast_margin": 8.61,
+      "forecast_margin": 8.6,
       "prior_margin": null,
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "governor:MN:3450e89a-4d4b-454e-bd27-b92950f69af0",
@@ -2656,7 +2459,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "governor:NE:17ee3d2c-159b-45f4-b3bb-5ba1b867bee9",
@@ -2705,7 +2508,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "governor:NH:aa4c8492-41ef-43e6-8771-ad6f1238b696",
@@ -2763,7 +2566,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "governor:NM:8c21109e-b56d-4126-81d7-88b555c9cec3",
@@ -2803,7 +2606,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "governor:NV:3d1bb307-25e7-4313-a1a0-142ed01dd9fd",
@@ -2843,7 +2646,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "governor:NY:830006b7-3338-4479-91e2-6676f21dde7f",
@@ -2883,7 +2686,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "governor:OH:f53d2c84-3d3b-451a-ad32-a0355ffaeae9",
@@ -2986,7 +2789,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "governor:PA:85f663f1-ccfd-4b88-991f-d204dbaec233",
@@ -3026,7 +2829,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "governor:RI:f1a05535-a07c-4c91-bc78-41280b96f1a8",
@@ -3066,7 +2869,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "governor:SC:5fd56fa3-965a-4bb0-97c9-e2224a12dedb",
@@ -3106,7 +2909,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "governor:TN:a48ea5a3-9d42-4555-a32b-c10094ad634a",
@@ -3146,7 +2949,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "governor:TX:fe1f0a9f-398c-415d-a0f1-74b42972f5db",
@@ -3156,14 +2959,14 @@
       "race_id": "fe1f0a9f-398c-415d-a0f1-74b42972f5db",
       "dem": "Gina Hinojosa",
       "rep": "Greg Abbott",
-      "dem_poll": 47.6,
-      "rep_poll": 48.8,
+      "dem_poll": 47.7,
+      "rep_poll": 48.9,
       "margin": -1.2,
       "dem_win": null,
       "rep_win": null,
-      "sigma": 4.23,
-      "pollsters": 9,
-      "effective_polls": 8.52,
+      "sigma": 4.26,
+      "pollsters": 8,
+      "effective_polls": 7.55,
       "latest_poll": "2026-11-02",
       "status": "Pre-election model stopped; consult official election results",
       "polls": [
@@ -3238,27 +3041,18 @@
           "n": 1214.0,
           "url": "https://quantusinsights.org/polling/f/texas-survey-paxton-up-one-abbott-ahead-by-five",
           "internal": false
-        },
-        {
-          "pollster_name": "CNN/SSRS",
-          "end": "2026-10-27",
-          "dem_pct": 46.0,
-          "rep_pct": 48.0,
-          "n": 923.0,
-          "url": "https://edition.cnn.com/2026/10/29/politics/cnn-polls-michigan-maine-texas-kansas-senate-races-midterms-vis",
-          "internal": false
         }
       ],
       "trend_adjustment": 0.0,
       "trend_pollsters": 0,
       "model_basis": "Current polls; trend evidence insufficient",
       "evidence_level": "Multiple pollsters; calibration still untested",
-      "forecast_margin": -1.24,
+      "forecast_margin": -1.16,
       "prior_margin": null,
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "governor:VT:0cfd4c9a-8767-4d53-bc7b-33584b6c53e5",
@@ -3298,7 +3092,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     },
     {
       "id": "governor:WI:21105b67-0435-425e-a9ef-284ab91297b8",
@@ -3338,7 +3132,7 @@
       "prior_weight": 0.0,
       "historical_source": null,
       "national_poll_margin": null,
-      "collected_at": "2026-12-11T16:41:52.272919+00:00"
+      "collected_at": "2026-12-12T08:27:04.971557+00:00"
     }
   ],
   "source_checks": [
@@ -3347,7 +3141,7 @@
       "ok": true,
       "truncated": false,
       "downloaded": 945,
-      "usable": 87,
+      "usable": 80,
       "rejected": 0
     },
     {
@@ -3355,7 +3149,7 @@
       "ok": true,
       "truncated": true,
       "downloaded": 1200,
-      "usable": 32,
+      "usable": 28,
       "rejected": 0
     },
     {
@@ -3363,7 +3157,7 @@
       "ok": true,
       "truncated": false,
       "downloaded": 1049,
-      "usable": 86,
+      "usable": 79,
       "rejected": 0
     }
   ],
