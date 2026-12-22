@@ -1,84 +1,84 @@
 {
-  "show_date": "2026-12-20",
-  "prepared_at": "2026-12-21T00:21:28.527210+00:00",
+  "show_date": "2026-12-21",
+  "prepared_at": "2026-12-22T03:14:17.808121+00:00",
   "reports": [
     {
-      "title": "Inside the dangerous evacuation missions to evacuate Ukraine's civilians",
-      "url": "https://www.abc.net.au/news/2026-12-21/inside-donbas-humanitarian-missions-under-russian-attack/107499410",
+      "title": "PM Wong offers condolences over death of former Thai PM Chavalit Yongchaiyudh",
+      "url": "https://www.channelnewsasia.com/singapore/pm-wong-condolences-chavalit-yongchaiyudh-thailand-6731076",
+      "source": "CNA / Singapore",
+      "published_at": "2026-12-22T03:11:39+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "Breaking: Bushfire flares up again on Flinders Island, as residents told 'leave now'",
+      "url": "https://www.abc.net.au/news/2026-12-22/bushfire-flares-on-flinders-island-during-hot-weather/107484124",
       "source": "ABC / Australia",
-      "published_at": "2026-12-21T00:16:53+00:00",
+      "published_at": "2026-12-22T03:10:52+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
-      "url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
-      "source": "Al Jazeera world news",
-      "published_at": "2026-12-21T00:10:26+00:00",
+      "title": "Hong Kong actress Charmaine Sheh mourns mother's death",
+      "url": "https://www.channelnewsasia.com/lifestyle/entertainment/charmaine-sheh-mourns-mothers-death-6730961",
+      "source": "CNA / Singapore",
+      "published_at": "2026-12-22T03:10:20+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
-      "url": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
-      "source": "NPR News",
-      "published_at": "2026-12-21T00:08:55+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "Christmas pudding rises to the occasion as lighter options get their just deserts",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/21/christmas-pudding-rises-to-the-occasion-waitrose",
-      "source": "Guardian world news",
-      "published_at": "2026-12-21T00:01:19+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "Live: Australia with mountain to climb as Black Caps chase victory on day five",
-      "url": "https://www.abc.net.au/news/2026-12-21/australia-vs-new-zealand-second-test-day-five-live-updates/107523320",
+      "title": "Breaking: Communities urged to leave immediately as fires near Ballarat close in",
+      "url": "https://www.abc.net.au/news/2026-12-22/leave-now-emergency-warning-issued-dereel-corindhap-fires/107528310",
       "source": "ABC / Australia",
-      "published_at": "2026-12-21T00:00:31+00:00",
+      "published_at": "2026-12-22T03:00:37+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-      "source": "Al Jazeera world news",
-      "published_at": "2026-12-21T00:00:00+00:00",
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published_at": "2026-12-22T02:55:57+00:00",
       "topic": "conflict",
       "kind": "News report"
     },
     {
-      "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+      "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+      "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "source": "CNBC Economy",
+      "published_at": "2026-12-22T02:48:32+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "Sydney Swans players foreshadow defamation action against sexual assault accusers and their lawyers",
+      "url": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
       "source": "Guardian world news",
-      "published_at": "2026-12-20T23:32:03+00:00",
-      "topic": "unrest",
-      "kind": "News report"
-    },
-    {
-      "title": "From hospitals to kindergartens, these Japanese women perform live music for free to spread joy and comfort",
-      "url": "https://www.channelnewsasia.com/lifestyle/women/japanese-women-free-live-music-singapore-6604521",
-      "source": "CNA / Singapore",
-      "published_at": "2026-12-20T23:16:37+00:00",
+      "published_at": "2026-12-22T02:35:45+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "Napoli owner blasts own players before calling live TV to back Allegri",
-      "url": "https://www.channelnewsasia.com/sport/napoli-owner-blasts-own-players-calling-live-tv-back-allegri-6728471",
-      "source": "CNA / Singapore",
-      "published_at": "2026-12-20T23:12:08+00:00",
+      "title": "SpaceX catches Starship booster, part one of double catch",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
+      "source": "Al Jazeera world news",
+      "published_at": "2026-12-22T02:33:04+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "Why is Christmas celebrated on Dec. 25?",
-      "url": "https://www.pbs.org/newshour/world/why-is-christmas-celebrated-on-dec-25",
-      "source": "PBS NewsHour",
-      "published_at": "2026-12-20T22:40:10+00:00",
+      "title": "Eisenkot leaves for first meeting with President Trump",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
+      "source": "Al Jazeera world news",
+      "published_at": "2026-12-22T02:26:20+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "SpaceX launches Starship rocket, attempts first double catch of booster and spacecraft",
+      "url": "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft",
+      "source": "France 24 / France",
+      "published_at": "2026-12-22T02:16:08+00:00",
       "topic": "News",
       "kind": "News report"
     }
