@@ -1,84 +1,84 @@
 {
-  "show_date": "2026-12-21",
-  "prepared_at": "2026-12-22T03:14:17.808121+00:00",
+  "show_date": "2026-12-22",
+  "prepared_at": "2026-12-23T02:40:02.405391+00:00",
   "reports": [
     {
-      "title": "PM Wong offers condolences over death of former Thai PM Chavalit Yongchaiyudh",
-      "url": "https://www.channelnewsasia.com/singapore/pm-wong-condolences-chavalit-yongchaiyudh-thailand-6731076",
-      "source": "CNA / Singapore",
-      "published_at": "2026-12-22T03:11:39+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "Breaking: Bushfire flares up again on Flinders Island, as residents told 'leave now'",
-      "url": "https://www.abc.net.au/news/2026-12-22/bushfire-flares-on-flinders-island-during-hot-weather/107484124",
+      "title": "Teen charged over crash that killed pregnant woman denies street racing",
+      "url": "https://www.abc.net.au/news/2026-12-23/teen-charged-fatal-narre-warren-crash-denies-street-racing/107531694",
       "source": "ABC / Australia",
-      "published_at": "2026-12-22T03:10:52+00:00",
+      "published_at": "2026-12-23T02:32:34+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "Hong Kong actress Charmaine Sheh mourns mother's death",
-      "url": "https://www.channelnewsasia.com/lifestyle/entertainment/charmaine-sheh-mourns-mothers-death-6730961",
+      "title": "Clint Eastwood: Giant of American cinema who spent decades at the top",
+      "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC U.S. and Canada",
+      "published_at": "2026-12-23T02:27:39+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "Singapore’s Christmas markets prepare for wet weather as more showers expected",
+      "url": "https://www.channelnewsasia.com/singapore/christmas-markets-wet-weather-preparations-6729456",
       "source": "CNA / Singapore",
-      "published_at": "2026-12-22T03:10:20+00:00",
+      "published_at": "2026-12-23T02:26:26+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "Breaking: Communities urged to leave immediately as fires near Ballarat close in",
-      "url": "https://www.abc.net.au/news/2026-12-22/leave-now-emergency-warning-issued-dereel-corindhap-fires/107528310",
-      "source": "ABC / Australia",
-      "published_at": "2026-12-22T03:00:37+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "US passes bill to ban prediction market bets on death and war",
-      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "published_at": "2026-12-22T02:55:57+00:00",
+      "title": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
+      "url": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
+      "source": "France 24 / France",
+      "published_at": "2026-12-23T02:22:24+00:00",
       "topic": "conflict",
       "kind": "News report"
     },
     {
-      "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-      "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
-      "source": "CNBC Economy",
-      "published_at": "2026-12-22T02:48:32+00:00",
+      "title": "Clint Eastwood had few lines in movies but was widely quoted",
+      "url": "https://www.abc.net.au/news/2026-12-23/clint-eastwood-had-few-lines-in-movies-but-was-widely-quoted/105699526",
+      "source": "ABC / Australia",
+      "published_at": "2026-12-23T02:22:18+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "Sydney Swans players foreshadow defamation action against sexual assault accusers and their lawyers",
-      "url": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
+      "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+      "url": "https://www.channelnewsasia.com/business/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-6733116",
+      "source": "CNA / Singapore",
+      "published_at": "2026-12-23T02:19:43+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
       "source": "Guardian world news",
-      "published_at": "2026-12-22T02:35:45+00:00",
+      "published_at": "2026-12-23T02:12:44+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "SpaceX catches Starship booster, part one of double catch",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
-      "source": "Al Jazeera world news",
-      "published_at": "2026-12-22T02:33:04+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "Eisenkot leaves for first meeting with President Trump",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
-      "source": "Al Jazeera world news",
-      "published_at": "2026-12-22T02:26:20+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "SpaceX launches Starship rocket, attempts first double catch of booster and spacecraft",
-      "url": "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft",
+      "title": "Hollywood star and Oscar-winning director Clint Eastwood dies at 96",
+      "url": "https://www.france24.com/en/culture/20261223-hollywood-star-and-oscar-winning-director-clint-eastwood-dies-at-96",
       "source": "France 24 / France",
-      "published_at": "2026-12-22T02:16:08+00:00",
+      "published_at": "2026-12-23T02:10:52+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
+      "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
+      "source": "Guardian world news",
+      "published_at": "2026-12-23T02:07:09+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "Clint Eastwood, 'Dirty Harry' actor and Oscar-winning director of 'Unforgiven,' has died at 96",
+      "url": "https://www.pbs.org/newshour/arts/clint-eastwood-dirty-harry-actor-and-oscar-winning-director-of-unforgiven-has-died-at-96",
+      "source": "PBS NewsHour",
+      "published_at": "2026-12-23T02:06:00+00:00",
       "topic": "News",
       "kind": "News report"
     }
