@@ -1,84 +1,84 @@
 {
-  "show_date": "2026-12-22",
-  "prepared_at": "2026-12-23T02:40:02.405391+00:00",
+  "show_date": "2026-12-23",
+  "prepared_at": "2026-12-24T01:47:13.811552+00:00",
   "reports": [
     {
-      "title": "Teen charged over crash that killed pregnant woman denies street racing",
-      "url": "https://www.abc.net.au/news/2026-12-23/teen-charged-fatal-narre-warren-crash-denies-street-racing/107531694",
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC world news",
+      "published_at": "2026-12-24T01:46:12+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "Unconventional request tops Christmas list for station kids",
+      "url": "https://www.abc.net.au/news/2026-12-24/rain-tops-christmas-wish-list-pilbara-cattle-statiom/107527858",
       "source": "ABC / Australia",
-      "published_at": "2026-12-23T02:32:34+00:00",
+      "published_at": "2026-12-24T01:44:42+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "Clint Eastwood: Giant of American cinema who spent decades at the top",
-      "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC U.S. and Canada",
-      "published_at": "2026-12-23T02:27:39+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "Singapore’s Christmas markets prepare for wet weather as more showers expected",
-      "url": "https://www.channelnewsasia.com/singapore/christmas-markets-wet-weather-preparations-6729456",
+      "title": "CNA Now: Police 'did what was necessary' to stop bus driver, says Shanmugam, plus other news as it happens",
+      "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-24-live-blog-6733876",
       "source": "CNA / Singapore",
-      "published_at": "2026-12-23T02:26:26+00:00",
+      "published_at": "2026-12-24T01:43:59+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
-      "url": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
-      "source": "France 24 / France",
-      "published_at": "2026-12-23T02:22:24+00:00",
-      "topic": "conflict",
+      "title": "‘It’s love’: Meet the German actor who has played Santa Claus in Singapore for 20 years",
+      "url": "https://www.channelnewsasia.com/singapore/peer-metze-santa-claus-german-christmas-6732056",
+      "source": "CNA / Singapore",
+      "published_at": "2026-12-24T01:43:04+00:00",
+      "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "Clint Eastwood had few lines in movies but was widely quoted",
-      "url": "https://www.abc.net.au/news/2026-12-23/clint-eastwood-had-few-lines-in-movies-but-was-widely-quoted/105699526",
+      "title": "Man linked to Isla Bell's death pleads guilty to charges",
+      "url": "https://www.abc.net.au/news/2026-12-24/marat-ganiev-guilty-plea-isla-bell-death/107534820",
       "source": "ABC / Australia",
-      "published_at": "2026-12-23T02:22:18+00:00",
+      "published_at": "2026-12-24T01:37:36+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
-      "url": "https://www.channelnewsasia.com/business/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-6733116",
-      "source": "CNA / Singapore",
-      "published_at": "2026-12-23T02:19:43+00:00",
+      "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+      "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+      "source": "Al Jazeera world news",
+      "published_at": "2026-12-24T01:12:41+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+      "title": "Victoria’s Coalition is ditching the ban on gas appliances. But that won’t fix the state’s looming energy problem",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/24/victoria-coalition-ditch-gas-appliance-ban-politics-analysis",
       "source": "Guardian world news",
-      "published_at": "2026-12-23T02:12:44+00:00",
+      "published_at": "2026-12-24T01:07:00+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "Hollywood star and Oscar-winning director Clint Eastwood dies at 96",
-      "url": "https://www.france24.com/en/culture/20261223-hollywood-star-and-oscar-winning-director-clint-eastwood-dies-at-96",
+      "title": "Venezuelan man shot by ICE in Texas released from federal custody",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/venezuelan-man-shot-by-ice-in-texas-released",
+      "source": "Guardian world news",
+      "published_at": "2026-12-24T00:56:48+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "US and China extend trade truce by six months, freezing tariffs until July",
+      "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
       "source": "France 24 / France",
-      "published_at": "2026-12-23T02:10:52+00:00",
+      "published_at": "2026-12-24T00:54:09+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
-      "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
-      "source": "Guardian world news",
-      "published_at": "2026-12-23T02:07:09+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "Clint Eastwood, 'Dirty Harry' actor and Oscar-winning director of 'Unforgiven,' has died at 96",
-      "url": "https://www.pbs.org/newshour/arts/clint-eastwood-dirty-harry-actor-and-oscar-winning-director-of-unforgiven-has-died-at-96",
-      "source": "PBS NewsHour",
-      "published_at": "2026-12-23T02:06:00+00:00",
+      "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
+      "source": "Al Jazeera world news",
+      "published_at": "2026-12-24T00:40:39+00:00",
       "topic": "News",
       "kind": "News report"
     }
