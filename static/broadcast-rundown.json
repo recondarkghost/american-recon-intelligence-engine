@@ -1,84 +1,84 @@
 {
-  "show_date": "2026-12-23",
-  "prepared_at": "2026-12-24T01:47:13.811552+00:00",
+  "show_date": "2026-12-24",
+  "prepared_at": "2026-12-25T00:46:52.204931+00:00",
   "reports": [
     {
-      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "title": "Libya reopens Tripoli airport after 12-year closure due to conflict",
+      "url": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-all-1573-rdf",
+      "source": "DW / Germany",
+      "published_at": "2026-12-25T00:37:00+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "A Christmas message from the International Space Station",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
+      "source": "Al Jazeera world news",
+      "published_at": "2026-12-25T00:36:09+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "Doumbe hands Jake Paul another devastating knockout loss",
+      "url": "https://www.abc.net.au/news/2026-12-25/jake-paul-cedric-doumbe/107536616",
+      "source": "ABC / Australia",
+      "published_at": "2026-12-25T00:35:09+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+      "source": "Guardian world news",
+      "published_at": "2026-12-25T00:33:24+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+      "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
+      "source": "Al Jazeera world news",
+      "published_at": "2026-12-25T00:21:25+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "News Wrap: Suicide bomber kills 27 at funeral in Pakistan",
+      "url": "https://www.pbs.org/newshour/show/news-wrap-suicide-bomber-kills-27-at-funeral-in-pakistan",
+      "source": "PBS NewsHour",
+      "published_at": "2026-12-24T23:55:22+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
+      "url": "https://www.pbs.org/newshour/show/as-christmas-ceasefire-holds-a-look-at-where-the-ukraine-war-stands",
+      "source": "PBS NewsHour",
+      "published_at": "2026-12-24T23:50:41+00:00",
+      "topic": "conflict",
+      "kind": "News report"
+    },
+    {
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC world news",
-      "published_at": "2026-12-24T01:46:12+00:00",
+      "published_at": "2026-12-24T23:45:25+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "Unconventional request tops Christmas list for station kids",
-      "url": "https://www.abc.net.au/news/2026-12-24/rain-tops-christmas-wish-list-pilbara-cattle-statiom/107527858",
-      "source": "ABC / Australia",
-      "published_at": "2026-12-24T01:44:42+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "CNA Now: Police 'did what was necessary' to stop bus driver, says Shanmugam, plus other news as it happens",
-      "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-24-live-blog-6733876",
+      "title": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes",
+      "url": "https://www.channelnewsasia.com/business/core-inflation-in-japans-capital-hits-1-12-year-high-cements-case-more-boj-hikes-6736606",
       "source": "CNA / Singapore",
-      "published_at": "2026-12-24T01:43:59+00:00",
-      "topic": "News",
+      "published_at": "2026-12-24T23:41:17+00:00",
+      "topic": "economy",
       "kind": "News report"
     },
     {
-      "title": "‘It’s love’: Meet the German actor who has played Santa Claus in Singapore for 20 years",
-      "url": "https://www.channelnewsasia.com/singapore/peer-metze-santa-claus-german-christmas-6732056",
-      "source": "CNA / Singapore",
-      "published_at": "2026-12-24T01:43:04+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "Man linked to Isla Bell's death pleads guilty to charges",
-      "url": "https://www.abc.net.au/news/2026-12-24/marat-ganiev-guilty-plea-isla-bell-death/107534820",
-      "source": "ABC / Australia",
-      "published_at": "2026-12-24T01:37:36+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "US judge halts Trump administration’s bid to expel Somali refugees",
-      "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
-      "source": "Al Jazeera world news",
-      "published_at": "2026-12-24T01:12:41+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "Victoria’s Coalition is ditching the ban on gas appliances. But that won’t fix the state’s looming energy problem",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/24/victoria-coalition-ditch-gas-appliance-ban-politics-analysis",
+      "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
       "source": "Guardian world news",
-      "published_at": "2026-12-24T01:07:00+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "Venezuelan man shot by ICE in Texas released from federal custody",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/venezuelan-man-shot-by-ice-in-texas-released",
-      "source": "Guardian world news",
-      "published_at": "2026-12-24T00:56:48+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "US and China extend trade truce by six months, freezing tariffs until July",
-      "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
-      "source": "France 24 / France",
-      "published_at": "2026-12-24T00:54:09+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
-      "source": "Al Jazeera world news",
-      "published_at": "2026-12-24T00:40:39+00:00",
+      "published_at": "2026-12-24T23:39:50+00:00",
       "topic": "News",
       "kind": "News report"
     }
