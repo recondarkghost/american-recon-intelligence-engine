@@ -1,84 +1,84 @@
 {
-  "show_date": "2026-12-30",
-  "prepared_at": "2026-12-31T00:37:35.371457+00:00",
+  "show_date": "2026-12-31",
+  "prepared_at": "2027-01-01T02:03:40.986735+00:00",
   "reports": [
     {
-      "title": "Australian shares set for smallest annual gain since 2014 as inflation, rate hikes bite",
-      "url": "https://www.channelnewsasia.com/business/australian-shares-set-smallest-annual-gain-2014-inflation-rate-hikes-bite-6743941",
-      "source": "CNA / Singapore",
-      "published_at": "2026-12-31T00:19:29+00:00",
+      "title": "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism",
+      "url": "https://www.pbs.org/newshour/politics/trump-invokes-1950s-anti-communist-law-after-u-s-strikes-on-cuba-draw-criticism",
+      "source": "PBS NewsHour",
+      "published_at": "2027-01-01T01:48:42+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "Board approves Trump's plan to remake DC park into pro-level golf course",
+      "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC U.S. and Canada",
+      "published_at": "2027-01-01T01:46:16+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC world news",
+      "published_at": "2027-01-01T01:43:18+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "Trump announces 15 percent tariff on copper imports to US",
+      "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+      "source": "Al Jazeera world news",
+      "published_at": "2027-01-01T01:41:26+00:00",
       "topic": "economy",
       "kind": "News report"
     },
     {
-      "title": "Stolen SUV crashes into NSW home with mother and children inside",
-      "url": "https://www.abc.net.au/news/2026-12-31/arrest-made-after-stolen-suv-crashes-into-woonona-family-home/107546944",
-      "source": "ABC / Australia",
-      "published_at": "2026-12-31T00:14:47+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says",
-      "url": "https://www.pbs.org/newshour/nation/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-state-report-says",
+      "title": "Macron says 'history will judge' his 10 years as president in last New Year's Eve address",
+      "url": "https://www.pbs.org/newshour/world/macron-says-history-will-judge-his-10-years-as-president-in-last-new-years-eve-address",
       "source": "PBS NewsHour",
-      "published_at": "2026-12-31T00:13:01+00:00",
+      "published_at": "2027-01-01T01:37:12+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "Rose Parade postponed as potentially ‘life-threatening’ storm to hit southern California",
-      "url": "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm",
-      "source": "Guardian world news",
-      "published_at": "2026-12-31T00:11:28+00:00",
+      "title": "Will I get the £100 energy payment and when will I receive it?",
+      "url": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published_at": "2027-01-01T01:36:19+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "Why does Gadarif matter in Sudan’s war?",
-      "url": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
+      "title": "Four things to consider as energy prices soar",
+      "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "published_at": "2027-01-01T01:34:37+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "Nigeria recalls UN ambassador over Cuba remarks",
+      "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
       "source": "Al Jazeera world news",
-      "published_at": "2026-12-31T00:06:23+00:00",
-      "topic": "conflict",
-      "kind": "News report"
-    },
-    {
-      "title": "Surf lifesaving exchange a three-decade friendship built on saving lives",
-      "url": "https://www.abc.net.au/news/2026-12-31/sister-surf-clubs-japan-and-australia-shaping-surf-lifesaving/107535048",
-      "source": "ABC / Australia",
-      "published_at": "2026-12-31T00:01:35+00:00",
+      "published_at": "2027-01-01T01:34:18+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "Millions of workers to gain stronger unfair dismissal rights from Friday",
-      "url": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday",
-      "source": "Guardian world news",
-      "published_at": "2026-12-31T00:01:34+00:00",
+      "title": "Experimental weight-loss drug bought on Telegram sends two Israeli women to the hospital",
+      "url": "https://www.jpost.com/health-and-wellness/article-920003",
+      "source": "Jerusalem Post Headlines",
+      "published_at": "2027-01-01T01:30:40+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "Hong Kong lights up skies with its largest-ever drone show",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
-      "source": "Al Jazeera world news",
-      "published_at": "2026-12-31T00:00:45+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "What makes this week's storms in California so powerful and dangerous",
-      "url": "https://www.pbs.org/newshour/show/what-makes-this-weeks-storms-in-california-so-powerful-and-dangerous",
-      "source": "PBS NewsHour",
-      "published_at": "2026-12-30T23:55:54+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "Building your own exercise playlist is sound advice, research shows",
-      "url": "https://www.channelnewsasia.com/lifestyle/wellness/exercise-playlist-research-6743261",
-      "source": "CNA / Singapore",
-      "published_at": "2026-12-30T23:46:03+00:00",
+      "title": "Maccabi Tel Aviv strengthens grip on top spot as Yehezkel nets hat trick against Beersheba",
+      "url": "https://www.jpost.com/sports/article-920022",
+      "source": "Jerusalem Post Headlines",
+      "published_at": "2027-01-01T01:28:21+00:00",
       "topic": "News",
       "kind": "News report"
     }
