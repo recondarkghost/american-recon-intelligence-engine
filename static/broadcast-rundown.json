@@ -1,84 +1,84 @@
 {
-  "show_date": "2026-12-31",
-  "prepared_at": "2027-01-01T02:03:40.986735+00:00",
+  "show_date": "2027-01-01",
+  "prepared_at": "2027-01-02T02:59:07.308759+00:00",
   "reports": [
     {
-      "title": "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism",
-      "url": "https://www.pbs.org/newshour/politics/trump-invokes-1950s-anti-communist-law-after-u-s-strikes-on-cuba-draw-criticism",
-      "source": "PBS NewsHour",
-      "published_at": "2027-01-01T01:48:42+00:00",
+      "title": "What we know about the latest US-Israel strikes against Iran",
+      "url": "https://www.abc.net.au/news/2027-01-02/us-israel-strikes-against-iran-what-we-know-why-now/107551172",
+      "source": "ABC / Australia",
+      "published_at": "2027-01-02T02:50:49+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "Board approves Trump's plan to remake DC park into pro-level golf course",
-      "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC U.S. and Canada",
-      "published_at": "2027-01-01T01:46:16+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "At least 60 dead after avalanche buries Kashmir village",
-      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC world news",
-      "published_at": "2027-01-01T01:43:18+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "Trump announces 15 percent tariff on copper imports to US",
-      "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+      "title": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
+      "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
       "source": "Al Jazeera world news",
-      "published_at": "2027-01-01T01:41:26+00:00",
-      "topic": "economy",
+      "published_at": "2027-01-02T02:43:38+00:00",
+      "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "Macron says 'history will judge' his 10 years as president in last New Year's Eve address",
-      "url": "https://www.pbs.org/newshour/world/macron-says-history-will-judge-his-10-years-as-president-in-last-new-years-eve-address",
+      "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; Trump says US conducting major strikes",
+      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "source": "Guardian world news",
+      "published_at": "2027-01-02T02:43:04+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "What Iran's initial response to US-Israeli strikes tells us about Tehran's calculations - analysis",
+      "url": "https://www.jpost.com/middle-east/article-920083",
+      "source": "Jerusalem Post Headlines",
+      "published_at": "2027-01-02T02:41:01+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "Southern Lebanon residents begin evacuating as Hezbollah weighs joining Iran attacks",
+      "url": "https://www.jpost.com/middle-east/article-920082",
+      "source": "Jerusalem Post Headlines",
+      "published_at": "2027-01-02T02:31:46+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "US and Israel launch strikes on Iran",
+      "url": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran",
+      "source": "France 24 / France",
+      "published_at": "2027-01-02T02:29:23+00:00",
+      "topic": "News",
+      "kind": "News report"
+    },
+    {
+      "title": "WATCH LIVE: Trump speaks after new U.S.-Israel strikes on Iran",
+      "url": "https://www.pbs.org/newshour/politics/watch-live-trump-speaks-after-new-u-s-israel-strikes-on-iran",
       "source": "PBS NewsHour",
-      "published_at": "2027-01-01T01:37:12+00:00",
+      "published_at": "2027-01-02T02:25:34+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "Will I get the £100 energy payment and when will I receive it?",
-      "url": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "published_at": "2027-01-01T01:36:19+00:00",
+      "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+      "source": "Guardian world news",
+      "published_at": "2027-01-02T02:24:40+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "Four things to consider as energy prices soar",
-      "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "published_at": "2027-01-01T01:34:37+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "Nigeria recalls UN ambassador over Cuba remarks",
-      "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
+      "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+      "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
       "source": "Al Jazeera world news",
-      "published_at": "2027-01-01T01:34:18+00:00",
+      "published_at": "2027-01-02T02:06:00+00:00",
       "topic": "News",
       "kind": "News report"
     },
     {
-      "title": "Experimental weight-loss drug bought on Telegram sends two Israeli women to the hospital",
-      "url": "https://www.jpost.com/health-and-wellness/article-920003",
-      "source": "Jerusalem Post Headlines",
-      "published_at": "2027-01-01T01:30:40+00:00",
-      "topic": "News",
-      "kind": "News report"
-    },
-    {
-      "title": "Maccabi Tel Aviv strengthens grip on top spot as Yehezkel nets hat trick against Beersheba",
-      "url": "https://www.jpost.com/sports/article-920022",
-      "source": "Jerusalem Post Headlines",
-      "published_at": "2027-01-01T01:28:21+00:00",
+      "title": "US and Israel launch strikes on Iran, Tehran responds with missiles",
+      "url": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
+      "source": "France 24 / France",
+      "published_at": "2027-01-02T02:04:40+00:00",
       "topic": "News",
       "kind": "News report"
     }
