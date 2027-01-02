@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-02T16:54:16.527191+00:00",
+  "checked_at": "2027-01-02T21:18:29.076319+00:00",
   "records": [
     {
       "government": "Palm Beach County",
@@ -23,9 +23,9 @@
       "basis": "Official monthly closing bond balance",
       "source": "https://www.tos.ohio.gov/files/Pdfs/BOD/2026/September2026_MonthlyPortfolioReview_2.pdf",
       "publisher": "Ohio Treasurer, June 2026 portfolio report",
-      "update_status": "No newer machine-verified amount obtained; previous dated figure retained",
+      "update_status": "Amount extracted from official closing-balance summary",
       "source_sha256": "920a901dc400b6ada60e18d06566c7f52d925507a573b9e17bc783b83307bfbd",
-      "last_verified_at": "2027-01-02T10:08:57.273682+00:00"
+      "last_verified_at": "2027-01-02T21:18:29.076319+00:00"
     }
   ],
   "source_checks": [
@@ -49,9 +49,9 @@
     },
     {
       "source": "Ohio monthly report",
-      "ok": false,
-      "url": "https://www.tos.ohio.gov/files/Pdfs/BOD/2026/September2026_MonthlyPortfolioReview.pdf",
-      "error": "Not a PDF report"
+      "ok": true,
+      "url": "https://www.tos.ohio.gov/files/Pdfs/BOD/2026/September2026_MonthlyPortfolioReview_2.pdf",
+      "report_date": "2026-09-30"
     },
     {
       "source": "Palm Beach County report index",
